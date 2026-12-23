@@ -251,9 +251,10 @@ function projectHTML(slug) {
   const next = nextProject(slug);
   const s = esc(slug);
   const head = coverItem(slug) ? `
-  <section class="p-hero" id="top">
+  <section class="p-hero${BLACK_HERO.has(slug) ? ' p-hero-black' : ''}" id="top">
     <div class="p-hero-bg"></div>
     <div class="p-hero-stick">
+      <canvas class="p-hero-ext" aria-hidden="true"></canvas>
       <div class="p-hero-title">
         <h1 class="display" data-edit="projects.${s}.title"></h1>
         <p class="lede" data-edit="projects.${s}.sub"></p>
@@ -407,10 +408,13 @@ function introHidden(boardEl) {
   return new Set([coverItem(route.slug), introText(route.slug)].filter(Boolean).map(i => i.id));
 }
 
+const BLACK_HERO = new Set(['future-ruins']);   // these open on solid black with a sharp-edged photo; the rest continue the photo's own colours
+let heroTone = null;
 let heroGeo = null;    // where the image starts (centred) and ends (right column), relative to the pinned stage   // { color: [r,g,b], imgTop: luminance of the photo's top band }
 function setupProjectHero() {
+  heroTone = null;
   heroGeo = null;
-  document.documentElement.classList.remove('hero-on');
+  document.documentElement.classList.remove('hero-on', 'hero-dark');
   const img = $('.p-hero-img');
   if (!img) return;
   const it = coverItem(route.slug);
@@ -424,13 +428,75 @@ function setupProjectHero() {
   img.src = localPreview.get(src) || safeSrc(v['1200']) || safeSrc(v['1600']) || src;
   img.addEventListener('load', function first() {
     img.removeEventListener('load', first);
+    heroTone = BLACK_HERO.has(route.slug) ? { color: [0, 0, 0] } : analyseHero(img);
+    if (heroTone) $('.p-hero-bg').style.background = `rgb(${heroTone.color.join(',')})`;
     const need = Math.min(innerWidth, innerHeight * img.naturalWidth / img.naturalHeight) * (devicePixelRatio || 1);
     const best = [['1200', v['1200']], ['1600', v['1600']]].find(([w, u]) => safeSrc(u) && +w >= need * 0.95);
     const sharp = best ? best[1] : src;
     if (!img.src.endsWith(sharp)) { const hi = new Image(); hi.src = sharp; hi.decode().then(() => { img.src = sharp; }).catch(() => {}); }
     measureHero();
-    projectHeroScroll();
+    drawHeroExtension();
+    projectHeroScroll(true);
   });
+}
+
+/* The page around the photo is the photo itself, continued: each edge row/column is stretched
+   outward to the screen's edges and softly blurred, so gradients, vignettes and floor glow carry
+   on past the frame with no seam. Drawn small (a quarter of screen size) and blurred, so it's cheap. */
+function drawHeroExtension() {
+  const cv = $('.p-hero-ext'), img = $('.p-hero-img'), stage = $('.p-hero-stick');
+  if (!cv || !heroGeo || !img.naturalWidth) return;
+  if (BLACK_HERO.has(route.slug)) { cv.hidden = true; return; }
+  const PAD = 40, Q = 4;                                     // canvas overhangs the screen (blur stays solid); quarter size
+  const W = stage.clientWidth + PAD * 2, H = stage.clientHeight + PAD * 2;
+  cv.width = Math.ceil(W / Q); cv.height = Math.ceil(H / Q);
+  const x = cv.getContext('2d');
+  // a small averaged copy of the photo: its edge pixels are smooth, not specks
+  const sw = 64, sh = Math.max(2, Math.round(64 * img.naturalHeight / img.naturalWidth));
+  const src = document.createElement('canvas');
+  src.width = sw; src.height = sh;
+  src.getContext('2d').drawImage(img, 0, 0, sw, sh);
+  // a photo whose border is one plain colour just sits on that colour (exact, nothing stretched);
+  // only a border that varies (gradients, vignettes running off the edge) gets continued outward
+  const sx = src.getContext('2d'), all = sx.getImageData(0, 0, sw, sh).data, ring = [];
+  for (let y = 0; y < sh; y++) for (let xx = 0; xx < sw; xx++) {
+    if (y > 0 && y < sh - 1 && xx > 0 && xx < sw - 1) continue;
+    const i = (y * sw + xx) * 4;
+    ring.push(lum(all[i], all[i + 1], all[i + 2]));
+  }
+  ring.sort((a, b) => a - b);
+  const plain = ring[Math.floor(ring.length * 0.95)] - ring[Math.floor(ring.length * 0.05)] < 12;
+  cv.hidden = plain;
+  // just inside the border, is the backdrop a different tone (like AIR's lit studio backdrop)?
+  // then the photo's box would still show, so only those photos get a soft edge into the page
+  const inner = [], ix0 = Math.round(sw * 0.1), iy0 = Math.round(sh * 0.1), ix1 = sw - 1 - ix0, iy1 = sh - 1 - iy0;
+  for (let y = iy0; y <= iy1; y++) for (let xx = ix0; xx <= ix1; xx++) {
+    if (y > iy0 && y < iy1 && xx > ix0 && xx < ix1) continue;
+    const i = (y * sw + xx) * 4;
+    inner.push(lum(all[i], all[i + 1], all[i + 2]));
+  }
+  inner.sort((a, b) => a - b);
+  const soft = Math.abs(inner[inner.length >> 1] - ring[ring.length >> 1]) > 6;
+  img.classList.toggle('p-hero-soft', soft);
+  const { S } = heroGeo;
+  const L = (S.x + PAD) / Q, T = (S.y + PAD) / Q, R = L + S.w / Q, B = T + S.h / Q, CW = cv.width, CH = cv.height;
+  x.imageSmoothingEnabled = true;
+  x.drawImage(src, 0, 0, sw, sh, L, T, R - L, B - T);                    // the photo
+  x.drawImage(src, 0, 0, 1, sh, 0, T, L, B - T);                         // left edge, stretched
+  x.drawImage(src, sw - 1, 0, 1, sh, R, T, CW - R, B - T);               // right edge
+  x.drawImage(src, 0, 0, sw, 1, L, 0, R - L, T);                         // top edge
+  x.drawImage(src, 0, sh - 1, sw, 1, L, B, R - L, CH - B);               // bottom edge
+  x.drawImage(src, 0, 0, 1, 1, 0, 0, L, T);                              // corners
+  x.drawImage(src, sw - 1, 0, 1, 1, R, 0, CW - R, T);
+  x.drawImage(src, 0, sh - 1, 1, 1, 0, B, L, CH - B);
+  x.drawImage(src, sw - 1, sh - 1, 1, 1, R, B, CW - R, CH - B);
+  // brightness along the top edge: that's what sits behind the title
+  try {
+    const row = sx.getImageData(0, 0, sw, 1).data;
+    let t = 0;
+    for (let i = 0; i < row.length; i += 4) t += lum(row[i], row[i + 1], row[i + 2]);
+    if (heroTone) heroTone.topL = t / sw;
+  } catch { /* keep the edge colour's brightness */ }
 }
 
 // Measure the image's centred position, and the right-column spot it glides to (desktop)
@@ -465,15 +531,39 @@ function measureHero() {
   Object.assign(copy.style, { marginLeft: `${br.left}px`, width: `${colW}px`, minHeight: `${innerHeight}px`, paddingTop: `${top}px`, paddingBottom: `${bottom}px` });
 }
 
-function projectHeroScroll() {
+// Dominant colour of the photo (most common colour, averaged)
+function analyseHero(img) {
+  try {
+    const N = 48, c = document.createElement('canvas');
+    c.width = c.height = N;
+    const x = c.getContext('2d', { willReadFrequently: true });
+    x.drawImage(img, 0, 0, N, N);
+    const d = x.getImageData(0, 0, N, N).data;
+    // the page takes the colour of the photo's edges (median of the outer ring), so the two meet without a seam
+    const ring = [[], [], []];
+    for (let y = 0; y < N; y++) for (let xx = 0; xx < N; xx++) {
+      if (y > 1 && y < N - 2 && xx > 1 && xx < N - 2) continue;
+      const i = (y * N + xx) * 4;
+      ring[0].push(d[i]); ring[1].push(d[i + 1]); ring[2].push(d[i + 2]);
+    }
+    const color = ring.map(ch => ch.sort((a, b) => a - b)[ch.length >> 1]);
+    return { color };
+  } catch { return null; }
+}
+const lum = (r, g, b) => 0.2126 * r + 0.7152 * g + 0.0722 * b;
+
+function projectHeroScroll(retone) {
   const hero = $('.p-hero');
   if (!hero) return;
   const vh = innerHeight;
   const sc = -hero.getBoundingClientRect().top;               // how far into the opening sequence we are
-  const pa = clamp(sc / (vh * 0.25), 0, 1);     // 1: black fades to white, title lifts away
-  const img = $('.p-hero-img'), title = $('.p-hero-title'), copy = $('.p-copy');
+  const pa = clamp(sc / (vh * 0.25), 0, 1);     // 1: colour fades to white, title lifts away
+  const img = $('.p-hero-img'), title = $('.p-hero-title'), bg = $('.p-hero-bg'), copy = $('.p-copy');
   title.style.opacity = String(clamp(1 - pa * 1.8, 0, 1));
-  $('.p-hero-bg').style.opacity = String(1 - pa);             // the black around the photo fades to the white page
+  bg.style.opacity = String(1 - pa);
+  const ext = $('.p-hero-ext');
+  if (ext) ext.style.opacity = String(1 - pa);               // the photo's extended surroundings fade with the colour
+  img.style.setProperty('--soft', `${(9 * (1 - pa)).toFixed(2)}%`);   // soft edge (only where needed) sharpens as the page turns white
   if (!reduceMotion) title.style.transform = `translateY(${-pa * 60}px)`;
   if (heroGeo && !reduceMotion) {
     const { S, T } = heroGeo;
@@ -500,8 +590,13 @@ function projectHeroScroll() {
   }
   const onHero = pa < 0.5;
   document.documentElement.classList.toggle('hero-on', onHero);
+  if (retone || onHero) {
+    // the title sits on the plain background colour: white on dark colours, black on light ones
+    const dark = heroTone ? (heroTone.topL ?? lum(...heroTone.color)) < 118 : false;
+    document.documentElement.classList.toggle('hero-dark', dark);
+  }
 }
-addEventListener('resize', () => { measureHero(); projectHeroScroll(); });
+addEventListener('resize', () => { measureHero(); drawHeroExtension(); projectHeroScroll(true); });
 
 /* ---------- reveal on scroll ---------- */
 const io = new IntersectionObserver(entries => {
@@ -1819,7 +1914,7 @@ function setEditing(on) {
   });
   if (!on) { select(null); hideFmt(); bindText(document); }
   const copyTxt = $('.p-copy > div'), copyIt = route.type === 'project' && introText(route.slug);
-  if (copyTxt && copyIt) { fillText(copyTxt, copyIt); measureHero(); projectHeroScroll(); }
+  if (copyTxt && copyIt) { fillText(copyTxt, copyIt); measureHero(); projectHeroScroll(true); }
   for (const el of $$('#view .item.text')) {               // switch credits between pinned (visitor) and as-written (owner)
     const it = findItem(el.closest('.board'), el.dataset.id);
     if (it) fillText($('.txt', el), it);
