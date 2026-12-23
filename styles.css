@@ -131,22 +131,12 @@ body:not(.editing) .board.side:not(:has(.item)) { margin-top: 0; }
 .reveal.now { transition: none; }
 
 /* ---------- PROJECT PAGE ---------- */
-/* full-screen top image (Vision Pro-style): shown whole, on its dominant colour */
+/* full-screen top image (Vision Pro-style): shown whole, with sharp edges, on black */
 .p-hero { position: relative; }
-.p-hero-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--bg); will-change: opacity; }
+.p-hero-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: #000; will-change: opacity; }
 .p-hero-stick { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: flex; flex-direction: column; align-items: center; }
-.p-hero-img.p-hero-soft {   /* photos whose backdrop differs just inside the border melt into the page */
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--soft, 9%), #000 calc(100% - var(--soft, 9%)), transparent), linear-gradient(to bottom, transparent, #000 var(--soft, 9%), #000 calc(100% - var(--soft, 9%)), transparent);
-  -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(to right, transparent, #000 var(--soft, 9%), #000 calc(100% - var(--soft, 9%)), transparent), linear-gradient(to bottom, transparent, #000 var(--soft, 9%), #000 calc(100% - var(--soft, 9%)), transparent);
-  mask-composite: intersect;
-}
-.p-hero-ext {   /* the photo's edges, continued to the screen's edges (drawn by the page) */
-  position: absolute; left: -40px; top: -40px; width: calc(100% + 80px); height: calc(100% + 80px);
-  filter: blur(14px); pointer-events: none; will-change: opacity;
-}
 .p-hero-title, .p-hero-frame { position: relative; z-index: 1; }
-.p-hero-frame { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; }
+.p-hero-frame { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; padding: 1px var(--pad) 4vh; }
 .p-hero-img {
   display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; will-change: transform;
 }
@@ -173,16 +163,15 @@ body.has-copy .p-hero { margin-bottom: 6vh; }   /* twice the room between the im
 .p-hero-credits[hidden] { display: none; }
 .p-hero-title {
   flex: none; width: 100%; padding: calc(52px + 1.5vh) var(--pad) 2.5vh;
-  text-align: center; color: #000; will-change: transform, opacity; pointer-events: none;
+  text-align: center; color: #fff; will-change: transform, opacity; pointer-events: none;
   transition: color .4s var(--ease);
 }
 .p-hero-title .display { font-size: clamp(36px, 6vw, 96px); }
 .p-hero-title .lede { color: inherit; opacity: .72; margin-top: 12px; }
-html.hero-dark .p-hero-title { color: #fff; }
 body.editing .p-hero-title, body.editing .p-hero-title [data-edit] { pointer-events: auto; }
 /* the menu sits on the photo: no frosted bar, and white text over dark photos */
+html.hero-on .nav { color: #fff; }
 html.hero-on .nav, html.hero-on .nav.scrolled { background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
-html.hero-on.hero-dark .nav { color: #fff; }
 /* below the top, project pages don't fade in on scroll */
 body.page-project .reveal { opacity: 1; transform: none; filter: none; }
 
