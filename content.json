@@ -109,20 +109,16 @@
      "w": 4,
      "h": 6,
      "caption": "CLUSTER",
-     "src": "/uploads/20261113-artshebe.jpg",
+     "src": "/uploads/20261223-ydvl4dpv.webp",
      "variants": {
-      "800": "/uploads/sized/20261113-artshebe-800.jpg",
-      "1200": "/uploads/sized/20261113-artshebe-1200.jpg",
-      "1600": "/uploads/sized/20261113-artshebe-1600.jpg",
+      "800": "/uploads/sized/20261223-ydvl4dpv-800.jpg",
+      "1200": "/uploads/sized/20261223-ydvl4dpv-1200.jpg",
+      "1600": "/uploads/sized/20261223-ydvl4dpv-1600.jpg",
       "w": 2800
      },
      "blur": true,
-     "crop": {
-      "x": 50,
-      "y": 50,
-      "z": 0.8
-     },
-     "link": "p:cluster"
+     "link": "p:cluster",
+     "fit": "cover"
     },
     {
      "id": "w5",
