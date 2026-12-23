@@ -45,6 +45,18 @@
   "seminar": {
    "title": "SOLID/VOID",
    "sub": "Spatial massing and surface articulation"
+  },
+  "cluster": {
+   "title": "CLUSTER",
+   "sub": "Stair & Dwelling"
+  },
+  "corona": {
+   "title": "CORONA",
+   "sub": "Screen & Frame"
+  },
+  "future-ruins": {
+   "title": "FUTURE RUINS",
+   "sub": "Time, landscape & decay"
   }
  },
  "boards": {
@@ -96,7 +108,7 @@
      "y": 0,
      "w": 4,
      "h": 6,
-     "caption": "WIP",
+     "caption": "CLUSTER",
      "src": "/uploads/20261113-artshebe.jpg",
      "variants": {
       "800": "/uploads/sized/20261113-artshebe-800.jpg",
@@ -109,7 +121,8 @@
       "x": 50,
       "y": 50,
       "z": 0.8
-     }
+     },
+     "link": "p:cluster"
     },
     {
      "id": "w5",
@@ -138,9 +151,17 @@
      "y": 6,
      "w": 4,
      "h": 4,
-     "caption": "WIP",
-     "link": null,
-     "z": 4
+     "caption": "CORONA",
+     "link": "p:corona",
+     "z": 4,
+     "src": "/uploads/20261222-pfnnsr1i.jpg",
+     "variants": {
+      "800": "/uploads/sized/20261222-pfnnsr1i-800.jpg",
+      "1200": "/uploads/sized/20261222-pfnnsr1i-1200.jpg",
+      "1600": "/uploads/sized/20261222-pfnnsr1i-1600.jpg",
+      "w": 2800
+     },
+     "blur": true
     },
     {
      "id": "9dxs6tmp",
@@ -149,10 +170,17 @@
      "y": 6,
      "w": 4,
      "h": 4,
-     "caption": "WIP",
-     "link": null,
+     "caption": "FUTURE RUINS",
+     "link": "p:future-ruins",
      "z": 4,
-     "blur": false
+     "blur": true,
+     "src": "/uploads/20261222-pkjtqax8.jpg",
+     "variants": {
+      "800": "/uploads/sized/20261222-pkjtqax8-800.jpg",
+      "1200": "/uploads/sized/20261222-pkjtqax8-1200.jpg",
+      "1600": "/uploads/sized/20261222-pkjtqax8-1600.jpg",
+      "w": 1920
+     }
     }
    ]
   },
@@ -1123,6 +1151,612 @@
       "x": 50,
       "y": 50,
       "z": 0.95
+     }
+    }
+   ]
+  },
+  "cluster": {
+   "items": [
+    {
+     "id": "5mf7n478",
+     "type": "text",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 10,
+     "size": "m",
+     "html": "<p>A housing project built from one repeating part: a stair cluster. The cluster is generated, folded and multiplied, then rotated and nested until stairs and dwellings lock together into a single stacked mass.</p><p>Four unit types plug into the clusters. Shared landings carry public space up through the building, between the private units.</p><p><br></p><p>Individual Project</p><p>3A Design Studio</p><p>Institution: SCI Arc</p><p>Instructor: Ramiro Diaz-Granados</p>"
+    },
+    {
+     "id": "fc1golhk",
+     "type": "image",
+     "x": 5,
+     "y": 0,
+     "w": 7,
+     "h": 10,
+     "src": "/uploads/20261222-jygkvk4o.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-jygkvk4o-800.jpg",
+      "1200": "/uploads/sized/20261222-jygkvk4o-1200.jpg",
+      "1600": "/uploads/sized/20261222-jygkvk4o-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "a6hhf964",
+     "type": "image",
+     "x": 0,
+     "y": 12,
+     "w": 12,
+     "h": 4,
+     "src": "/uploads/20261222-4urgebac.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-4urgebac-800.jpg",
+      "1200": "/uploads/sized/20261222-4urgebac-1200.jpg",
+      "1600": "/uploads/sized/20261222-4urgebac-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "ckad66tl",
+     "type": "image",
+     "x": 0,
+     "y": 17,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-1oym09ce.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-1oym09ce-800.jpg",
+      "1200": "/uploads/sized/20261222-1oym09ce-1200.jpg",
+      "1600": "/uploads/sized/20261222-1oym09ce-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "5a23zjey",
+     "type": "image",
+     "x": 6,
+     "y": 17,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-743gfc6b.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-743gfc6b-800.jpg",
+      "1200": "/uploads/sized/20261222-743gfc6b-1200.jpg",
+      "1600": "/uploads/sized/20261222-743gfc6b-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "ynauirn6",
+     "type": "image",
+     "x": 0,
+     "y": 22,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-2yfma1fl.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-2yfma1fl-800.jpg",
+      "1200": "/uploads/sized/20261222-2yfma1fl-1200.jpg",
+      "1600": "/uploads/sized/20261222-2yfma1fl-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "vr43xpr6",
+     "type": "image",
+     "x": 6,
+     "y": 22,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-lionzvfp.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-lionzvfp-800.jpg",
+      "1200": "/uploads/sized/20261222-lionzvfp-1200.jpg",
+      "1600": "/uploads/sized/20261222-lionzvfp-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "irefue1d",
+     "type": "image",
+     "x": 0,
+     "y": 27,
+     "w": 12,
+     "h": 5,
+     "src": "/uploads/20261222-qe12u0pw.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-qe12u0pw-800.jpg",
+      "1200": "/uploads/sized/20261222-qe12u0pw-1200.jpg",
+      "1600": "/uploads/sized/20261222-qe12u0pw-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "v6n8ix29",
+     "type": "image",
+     "x": 0,
+     "y": 33,
+     "w": 12,
+     "h": 5,
+     "src": "/uploads/20261222-ejn82plm.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-ejn82plm-800.jpg",
+      "1200": "/uploads/sized/20261222-ejn82plm-1200.jpg",
+      "1600": "/uploads/sized/20261222-ejn82plm-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "uuidhlw5",
+     "type": "image",
+     "x": 0,
+     "y": 39,
+     "w": 12,
+     "h": 8,
+     "src": "/uploads/20261222-jqrfm0ke.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-jqrfm0ke-800.jpg",
+      "1200": "/uploads/sized/20261222-jqrfm0ke-1200.jpg",
+      "1600": "/uploads/sized/20261222-jqrfm0ke-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "shkkq03z",
+     "type": "image",
+     "x": 0,
+     "y": 48,
+     "w": 12,
+     "h": 7,
+     "src": "/uploads/20261222-mame9a45.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-mame9a45-800.jpg",
+      "1200": "/uploads/sized/20261222-mame9a45-1200.jpg",
+      "1600": "/uploads/sized/20261222-mame9a45-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "q5w5i75y",
+     "type": "image",
+     "x": 0,
+     "y": 56,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-2aytecsw.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-2aytecsw-800.jpg",
+      "1200": "/uploads/sized/20261222-2aytecsw-1200.jpg",
+      "1600": "/uploads/sized/20261222-2aytecsw-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "s3y1ukf0",
+     "type": "image",
+     "x": 6,
+     "y": 56,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-34ueruti.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-34ueruti-800.jpg",
+      "1200": "/uploads/sized/20261222-34ueruti-1200.jpg",
+      "1600": "/uploads/sized/20261222-34ueruti-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "6qo59csr",
+     "type": "image",
+     "x": 0,
+     "y": 61,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-044qz1t7.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-044qz1t7-800.jpg",
+      "1200": "/uploads/sized/20261222-044qz1t7-1200.jpg",
+      "1600": "/uploads/sized/20261222-044qz1t7-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "2xacp80v",
+     "type": "image",
+     "x": 6,
+     "y": 61,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-vt591ecv.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-vt591ecv-800.jpg",
+      "1200": "/uploads/sized/20261222-vt591ecv-1200.jpg",
+      "1600": "/uploads/sized/20261222-vt591ecv-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "s7p4esof",
+     "type": "image",
+     "x": 0,
+     "y": 65,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-bxnnp88x.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-bxnnp88x-800.jpg",
+      "1200": "/uploads/sized/20261222-bxnnp88x-1200.jpg",
+      "1600": "/uploads/sized/20261222-bxnnp88x-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "o9ufq48k",
+     "type": "image",
+     "x": 6,
+     "y": 65,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-vl8u1h8x.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-vl8u1h8x-800.jpg",
+      "1200": "/uploads/sized/20261222-vl8u1h8x-1200.jpg",
+      "1600": "/uploads/sized/20261222-vl8u1h8x-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "wfxjrp6c",
+     "type": "image",
+     "x": 0,
+     "y": 70,
+     "w": 12,
+     "h": 8,
+     "src": "/uploads/20261222-r3dh5lgv.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-r3dh5lgv-800.jpg",
+      "1200": "/uploads/sized/20261222-r3dh5lgv-1200.jpg",
+      "1600": "/uploads/sized/20261222-r3dh5lgv-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "nys9fpp4",
+     "type": "image",
+     "x": 0,
+     "y": 79,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-hzraqek9.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-hzraqek9-800.jpg",
+      "1200": "/uploads/sized/20261222-hzraqek9-1200.jpg",
+      "1600": "/uploads/sized/20261222-hzraqek9-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "u0331u5o",
+     "type": "image",
+     "x": 6,
+     "y": 79,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-0qnjpdrn.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-0qnjpdrn-800.jpg",
+      "1200": "/uploads/sized/20261222-0qnjpdrn-1200.jpg",
+      "1600": "/uploads/sized/20261222-0qnjpdrn-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "khnb945q",
+     "type": "image",
+     "x": 0,
+     "y": 83,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-8nmj8s5p.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-8nmj8s5p-800.jpg",
+      "1200": "/uploads/sized/20261222-8nmj8s5p-1200.jpg",
+      "1600": "/uploads/sized/20261222-8nmj8s5p-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "jr5rstsn",
+     "type": "image",
+     "x": 6,
+     "y": 83,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-3skuj4n4.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-3skuj4n4-800.jpg",
+      "1200": "/uploads/sized/20261222-3skuj4n4-1200.jpg",
+      "1600": "/uploads/sized/20261222-3skuj4n4-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "6cgwkan1",
+     "type": "image",
+     "x": 0,
+     "y": 88,
+     "w": 4,
+     "h": 5,
+     "src": "/uploads/20261222-6i6ozcdt.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-6i6ozcdt-800.jpg",
+      "1200": "/uploads/sized/20261222-6i6ozcdt-1200.jpg",
+      "1600": "/uploads/sized/20261222-6i6ozcdt-1600.jpg",
+      "w": 2133
+     }
+    },
+    {
+     "id": "dy5gyx6c",
+     "type": "image",
+     "x": 4,
+     "y": 88,
+     "w": 4,
+     "h": 5,
+     "src": "/uploads/20261222-xtnas2jr.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-xtnas2jr-800.jpg",
+      "1200": "/uploads/sized/20261222-xtnas2jr-1200.jpg",
+      "1600": "/uploads/sized/20261222-xtnas2jr-1600.jpg",
+      "w": 2560
+     }
+    },
+    {
+     "id": "ua13jbai",
+     "type": "image",
+     "x": 8,
+     "y": 88,
+     "w": 4,
+     "h": 5,
+     "src": "/uploads/20261222-rfb2hnrx.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-rfb2hnrx-800.jpg",
+      "1200": "/uploads/sized/20261222-rfb2hnrx-1200.jpg",
+      "1600": "/uploads/sized/20261222-rfb2hnrx-1600.jpg",
+      "w": 2304
+     }
+    }
+   ]
+  },
+  "corona": {
+   "items": [
+    {
+     "id": "cfamx0r7",
+     "type": "text",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 10,
+     "size": "m",
+     "html": "<p>A construction study of the National Museum of African American History and Culture in Washington, D.C. (Freelon Adjaye Bond / SmithGroup). The bronze-colored screen gives the museum its appearance and filters sunlight, while the glazing behind it forms the weather-protective envelope.</p><p>One corner is taken apart as a chunk: patterned panels, the steel that carries them, and the glazed wall behind. It was drawn, modeled and built as a physical model.</p><p><br></p><p>Group project with Lizbeth Flores and Yelena Harutyunyan</p><p>Tectonics</p><p>Institution: SCI Arc</p><p>Instructor: David Freeland</p>"
+    },
+    {
+     "id": "f0r7q24t",
+     "type": "image",
+     "x": 5,
+     "y": 0,
+     "w": 7,
+     "h": 10,
+     "src": "/uploads/20261222-pfnnsr1i.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-pfnnsr1i-800.jpg",
+      "1200": "/uploads/sized/20261222-pfnnsr1i-1200.jpg",
+      "1600": "/uploads/sized/20261222-pfnnsr1i-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "5datejh9",
+     "type": "image",
+     "x": 0,
+     "y": 12,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-yhud4udj.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-yhud4udj-800.jpg",
+      "1200": "/uploads/sized/20261222-yhud4udj-1200.jpg",
+      "1600": "/uploads/sized/20261222-yhud4udj-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "c2ip9te7",
+     "type": "image",
+     "x": 6,
+     "y": 12,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-85tallgv.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-85tallgv-800.jpg",
+      "1200": "/uploads/sized/20261222-85tallgv-1200.jpg",
+      "1600": "/uploads/sized/20261222-85tallgv-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "az8j62ba",
+     "type": "image",
+     "x": 0,
+     "y": 17,
+     "w": 5,
+     "h": 8,
+     "src": "/uploads/20261222-1251uiaz.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-1251uiaz-800.jpg",
+      "1200": "/uploads/sized/20261222-1251uiaz-1200.jpg",
+      "1600": "/uploads/sized/20261222-1251uiaz-1600.jpg",
+      "w": 2000
+     }
+    },
+    {
+     "id": "okgxz0a1",
+     "type": "image",
+     "x": 6,
+     "y": 17,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-6vmykacb.webp",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-6vmykacb-800.jpg",
+      "1200": "/uploads/sized/20261222-6vmykacb-1200.jpg",
+      "1600": "/uploads/sized/20261222-6vmykacb-1600.jpg",
+      "w": 2800
+     }
+    },
+    {
+     "id": "jxvup64p",
+     "type": "text",
+     "x": 6,
+     "y": 21,
+     "w": 3,
+     "h": 4,
+     "size": "s",
+     "html": "<p>1&nbsp; Insulated glass canopy on steel rafter</p><p>2&nbsp; Steel horizontal truss</p><p>3&nbsp; Steel corona frame</p><p>4&nbsp; Stainless steel tension rod</p><p>5&nbsp; Insulated glass unit, low-E</p><p>6&nbsp; Cast aluminum corona panel, bronze PVDF finish</p><p>7&nbsp; Steel mullion</p><p>8&nbsp; Stainless steel casting</p>"
+    },
+    {
+     "id": "pyey8673",
+     "type": "text",
+     "x": 9,
+     "y": 21,
+     "w": 3,
+     "h": 4,
+     "size": "s",
+     "html": "<p>9&nbsp; Aluminum transition mullion, structurally glazed</p><p>10&nbsp; Structural silicone sealant</p><p>11&nbsp; Vertical steel mullion</p><p>12&nbsp; Isolation gasket</p><p>13&nbsp; Steel horizontal support rail</p><p>14&nbsp; Slotted clip angle with bolts</p><p>15&nbsp; Steel corona vertical support</p>"
+    }
+   ]
+  },
+  "future-ruins": {
+   "items": [
+    {
+     "id": "7pyqos7v",
+     "type": "text",
+     "x": 0,
+     "y": 0,
+     "w": 4,
+     "h": 10,
+     "size": "m",
+     "html": "<p>Investigation of the transformation of architectural permanence through the lens of a future ruin. By displacing an iconic precedent from its original context and embedding it into a new, speculative site in Downtown Los Angeles, we explored a world where architecture, landscape, and time become inseparable.</p><p>The study introduces a reimagined vehicle as a secondary protagonist, creating a cinematic narrative that examines the intersection of infrastructure and mobility within a decaying environment. The final work utilizes Unreal Engine to visualize this speculative atmosphere through animation, shifting the focus from static building to an experience of narrative and time.</p><p><br></p><p>Group project with Shun Lae Aung</p><p>Visual Studies II</p><p>Institution: SCI Arc</p><p>Instructors: Kordae Henry and Aminatou Fall</p>"
+    },
+    {
+     "id": "wmm8z5l2",
+     "type": "image",
+     "x": 5,
+     "y": 0,
+     "w": 7,
+     "h": 10,
+     "src": "/uploads/20261222-i5u759fj.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-i5u759fj-800.jpg",
+      "1200": "/uploads/sized/20261222-i5u759fj-1200.jpg",
+      "1600": "/uploads/sized/20261222-i5u759fj-1600.jpg",
+      "w": 1920
+     }
+    },
+    {
+     "id": "hyv7koj5",
+     "type": "image",
+     "x": 0,
+     "y": 12,
+     "w": 12,
+     "h": 7,
+     "src": "/uploads/20261222-pkjtqax8.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-pkjtqax8-800.jpg",
+      "1200": "/uploads/sized/20261222-pkjtqax8-1200.jpg",
+      "1600": "/uploads/sized/20261222-pkjtqax8-1600.jpg",
+      "w": 1920
+     }
+    },
+    {
+     "id": "a6t9rdgq",
+     "type": "image",
+     "x": 0,
+     "y": 20,
+     "w": 12,
+     "h": 7,
+     "src": "/uploads/20261222-g6rrlwvg.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-g6rrlwvg-800.jpg",
+      "1200": "/uploads/sized/20261222-g6rrlwvg-1200.jpg",
+      "1600": "/uploads/sized/20261222-g6rrlwvg-1600.jpg",
+      "w": 1920
+     }
+    },
+    {
+     "id": "j6oo8ow9",
+     "type": "image",
+     "x": 0,
+     "y": 28,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-f6dtbskd.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-f6dtbskd-800.jpg",
+      "1200": "/uploads/sized/20261222-f6dtbskd-1200.jpg",
+      "1600": "/uploads/sized/20261222-f6dtbskd-1600.jpg",
+      "w": 1920
+     }
+    },
+    {
+     "id": "m6pwadv3",
+     "type": "image",
+     "x": 6,
+     "y": 28,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261222-0x1hp26s.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261222-0x1hp26s-800.jpg",
+      "1200": "/uploads/sized/20261222-0x1hp26s-1200.jpg",
+      "1600": "/uploads/sized/20261222-0x1hp26s-1600.jpg",
+      "w": 1920
      }
     }
    ]
