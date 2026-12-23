@@ -1766,6 +1766,81 @@
      "h": 4,
      "size": "s",
      "html": "<p>9&nbsp; Aluminum transition mullion, structurally glazed</p><p>10&nbsp; Structural silicone sealant</p><p>11&nbsp; Vertical steel mullion</p><p>12&nbsp; Isolation gasket</p><p>13&nbsp; Steel horizontal support rail</p><p>14&nbsp; Slotted clip angle with bolts</p><p>15&nbsp; Steel corona vertical support</p>"
+    },
+    {
+     "id": "bmvrwf4b",
+     "type": "image",
+     "x": 0,
+     "y": 28,
+     "w": 12,
+     "h": 8,
+     "src": "/uploads/20261223-ny1x8wg5.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261223-ny1x8wg5-800.jpg",
+      "1200": "/uploads/sized/20261223-ny1x8wg5-1200.jpg",
+      "w": 1448
+     }
+    },
+    {
+     "id": "g64y39mz",
+     "type": "image",
+     "x": 0,
+     "y": 37,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261223-3hq7zeqf.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261223-3hq7zeqf-800.jpg",
+      "1200": "/uploads/sized/20261223-3hq7zeqf-1200.jpg",
+      "w": 1448
+     }
+    },
+    {
+     "id": "ysvldrqw",
+     "type": "image",
+     "x": 6,
+     "y": 37,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261223-vyzhmn1w.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261223-vyzhmn1w-800.jpg",
+      "1200": "/uploads/sized/20261223-vyzhmn1w-1200.jpg",
+      "w": 1448
+     }
+    },
+    {
+     "id": "wwm34bp7",
+     "type": "image",
+     "x": 0,
+     "y": 41,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261223-kmgzd9cl.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261223-kmgzd9cl-800.jpg",
+      "1200": "/uploads/sized/20261223-kmgzd9cl-1200.jpg",
+      "w": 1448
+     }
+    },
+    {
+     "id": "8dwbl3w6",
+     "type": "image",
+     "x": 6,
+     "y": 41,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261223-e27e2slp.jpg",
+     "caption": "",
+     "variants": {
+      "800": "/uploads/sized/20261223-e27e2slp-800.jpg",
+      "1200": "/uploads/sized/20261223-e27e2slp-1200.jpg",
+      "w": 1448
+     }
     }
    ]
   },
