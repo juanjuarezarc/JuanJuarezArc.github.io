@@ -207,6 +207,7 @@ body.page-project .reveal { opacity: 1; transform: none; filter: none; }
    THE GRID BOARD (desktop-style canvas)
    ========================================================= */
 .board { position: relative; width: 100%; --cell: 100px; }
+.zone.tight .board { --gap: 20px; }     /* project pages: more air between neighbours than the Work grid */
 .item {
   position: absolute; top: 0; left: 0;
   transition: transform .6s var(--ease), width .6s var(--ease), height .6s var(--ease), opacity .45s var(--ease);
@@ -484,6 +485,7 @@ body:not(.editing) .dock .edit-only { display: none; }
   /* Phones show the same grid as a laptop, scaled to the screen width:
      thinner margins and gaps in proportion, and text kept at a readable minimum. */
   :root { --pad: 14px; --gap: 4px; }
+  .zone.tight .board { --gap: 7px; }
   /* phones: everything fades and rises without blur, which keeps scrolling smooth */
   .reveal { filter: none; }
   .hero .display, .hero .lede { animation-name: riseLite; }

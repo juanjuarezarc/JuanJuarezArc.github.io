@@ -768,6 +768,21 @@ function sizeBoard(boardEl, m, minPx = 0, b = boardOf(boardEl)) {
   boardEl.style.height = `${Math.max(rows * m.cell - m.gap, minPx, 0)}px`;
 }
 
+/* Project pages: a row left blank between blocks is a pause, so it opens up more than one plain
+   row, and a double blank row (a new section) opens up much more. Side by side work stays aligned.
+   Owner mode shows the true grid positions, so blocks land where they are dropped. */
+const PAUSE = 0.6, SECTION = 1.1;   // extra room, in rows, for a single / double blank row
+function breathe(boardEl, b, m) {
+  if (route.type !== 'project' || boardEl.dataset.board !== route.slug) return [];
+  const out = [];
+  let end = null;
+  for (const it of b.items.slice().sort((p, q) => p.y - q.y)) {
+    if (end !== null && it.y > end) out.push({ line: it.y, extra: (it.y - end >= 2 ? SECTION : PAUSE) * m.cell });
+    end = Math.max(end === null ? 0 : end, it.y + it.h);
+  }
+  return out;
+}
+
 /* Text keeps a readable size on small screens, so it can need more room than its box.
    Give it that room: the text block grows to fit, and everything that starts below it
    moves down by the same amount (like adding a little height to the grid at that line),
@@ -776,6 +791,7 @@ function sizeBoard(boardEl, m, minPx = 0, b = boardOf(boardEl)) {
 function fitText(boardEl, b, m) {
   const grow = [];
   if (!editing) {
+    grow.push(...breathe(boardEl, b, m));
     for (const el of $$('.item.text', boardEl)) {
       const it = b.items.find(x => x.id === el.dataset.id);
       if (!it) continue;
