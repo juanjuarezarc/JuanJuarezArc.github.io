@@ -322,6 +322,10 @@ a.inner.blurred:hover img, a.inner.blurred:hover video { filter: blur(calc(var(-
   text-shadow: 0 0 24px rgba(0, 0, 0, .25);
 }
 .inner.blurred.light-bg .cap { color: #000; text-shadow: 0 0 24px rgba(255, 255, 255, .3); }
+/* each letter is black or white depending on what is behind it (app.js: captionTone) */
+.inner.blurred .cap .word { display: inline-block; white-space: nowrap; }
+.inner.blurred .cap .ltr { color: #fff; text-shadow: 0 0 18px rgba(0, 0, 0, .3); transition: color .4s var(--ease); }
+.inner.blurred .cap .ltr.dark { color: #000; text-shadow: 0 0 18px rgba(255, 255, 255, .35); }
 
 /* credits pinned to the bottom of their text block (level with the image beside it) */
 .txt.split { display: flex; flex-direction: column; min-height: 100%; }

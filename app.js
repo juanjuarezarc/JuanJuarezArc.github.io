@@ -725,8 +725,7 @@ function itemEl(it, i) {
         dust.innerHTML = '<span class="specks fine"></span><span class="specks dark"></span><span class="specks near"></span>';
         inner.appendChild(dust);
         if (m.tagName === 'IMG') {
-          if (m.complete && m.naturalWidth) captionTone(inner, m);
-          else m.addEventListener('load', () => captionTone(inner, m), { once: true });
+          m.addEventListener('load', () => captionTone(inner, m));   // again when a sharper copy loads
         }
       }
     } else {
@@ -835,6 +834,9 @@ function layoutBoard(boardEl) {
     if (img) img.sizes = `${Math.ceil(it.w * m.cell * (it.blur ? 0.3 : 1))}px`;
   }
   sizeBoard(boardEl, m, fitText(boardEl, view, m), view);
+  toneCaptions(boardEl);
+  clearTimeout(boardEl._tone);                                // and once more when tiles have settled into a new size
+  boardEl._tone = setTimeout(() => toneCaptions(boardEl), 1000);
 }
 
 function bindBoard(boardEl) {
@@ -1103,19 +1105,77 @@ function fillText(t, it) {
 
 // Blurred tiles: dark title on light photos, white title on dark ones
 function captionTone(inner, img) {
+  const cap = inner.querySelector('.cap');
+  if (!cap || !img.naturalWidth || !inner.clientWidth) return;
   try {
+    // draw the photo the way it sits in the tile (crop, fit and zoom), small: the tile is blurred anyway
+    const Q = 6;
+    const tile = inner.getBoundingClientRect();
+    const g = zoomGeometry(img);
+    const W = Math.max(4, Math.round(tile.width / Q)), H = Math.max(4, Math.round(tile.height / Q));
     const c = document.createElement('canvas');
-    c.width = c.height = 8;
-    const x = c.getContext('2d');
-    const w = img.naturalWidth, h = img.naturalHeight;
-    x.drawImage(img, w * 0.25, h * 0.35, w * 0.5, h * 0.3, 0, 0, 8, 8);   // the middle, where the title sits
-    const d = x.getImageData(0, 0, 8, 8).data;
-    let sum = 0;
-    for (let i = 0; i < d.length; i += 4) sum += 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2];
-    // above ~118 (of 255) black text has more contrast than white
-    inner.classList.toggle('light-bg', sum / (d.length / 4) > 118);
+    c.width = W; c.height = H;
+    const x = c.getContext('2d', { willReadFrequently: true });
+    const bg = getComputedStyle(inner).backgroundColor;
+    x.fillStyle = '#fff'; x.fillRect(0, 0, W, H);
+    x.fillStyle = bg; x.fillRect(0, 0, W, H);
+    x.imageSmoothingQuality = 'high';
+    const dh = g.dw * img.naturalHeight / img.naturalWidth;
+    const px = g.cx + g.ox - tile.left, py = g.cy + g.oy - tile.top;      // the picture's centre in the tile
+    x.drawImage(img, (px - g.dw / 2) / Q, (py - dh / 2) / Q, g.dw / Q, dh / Q);
+    const d = x.getImageData(0, 0, W, H).data;
+
+    // one span per letter (words stay whole when a long title wraps)
+    if (!cap.querySelector('.ltr') || cap.dataset.t !== cap.textContent) {
+      const text = cap.textContent, line = document.createElement('span');
+      text.split(/(\s+)/).forEach(w => {
+        if (!w.trim()) { line.append(w); return; }
+        const word = document.createElement('span');
+        word.className = 'word';
+        for (const ch of w) { const l = document.createElement('span'); l.className = 'ltr'; l.textContent = ch; word.append(l); }
+        line.append(word);
+      });
+      cap.replaceChildren(line);
+      cap.dataset.t = text;
+      cap.setAttribute('aria-hidden', 'true');       // the photo's own label already says the title
+      line.style.textAlign = 'center';
+    }
+
+    // relative luminance behind each letter, softened by the same blur the photo has
+    const lin = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+    const blur = 0.26 * (parseFloat(getComputedStyle(inner).getPropertyValue('--cell')) || 100);   // as in styles.css (.inner.blurred img)
+    const sd = Math.max(1, blur / Q), rad = Math.ceil(sd * 2.5);
+    const behind = el => {
+      const r = el.getBoundingClientRect();
+      const mx = (r.left + r.width / 2 - tile.left) / Q, my = (r.top + r.height / 2 - tile.top) / Q;
+      let R = 0, G = 0, B = 0, w = 0;
+      for (let yy = Math.max(0, Math.floor(my - rad)); yy < Math.min(H, my + rad); yy++) {
+        for (let xx = Math.max(0, Math.floor(mx - rad)); xx < Math.min(W, mx + rad); xx++) {
+          const k = Math.exp(-((xx + 0.5 - mx) ** 2 + (yy + 0.5 - my) ** 2) / (2 * sd * sd)), n = (yy * W + xx) * 4;
+          R += d[n] * k; G += d[n + 1] * k; B += d[n + 2] * k; w += k;
+        }
+      }
+      return w ? 0.2126 * lin(R / w) + 0.7152 * lin(G / w) + 0.0722 * lin(B / w) : 0;
+    };
+    const letters = $$('.ltr', cap), L = letters.map(behind);
+    const white = l => 1.05 / (l + 0.05), black = l => (l + 0.05) / 0.05 * 0.6;
+    // contrast against each colour; on mid greys thin white letters read better than the formula says, so black counts for less
+    // the whole title takes the colour that reads best on average; a letter only switches
+    // when that colour would be hard to read right where the letter sits
+    const base = L.reduce((t, l) => t + Math.log(black(l) / white(l)), 0) > 0;  // true: black
+    letters.forEach((el, n) => {
+      const own = base ? black(L[n]) : white(L[n]), other = base ? white(L[n]) : black(L[n]);
+      el.classList.toggle('dark', own < 3 && other > own ? !base : base);
+    });
+    inner.classList.toggle('light-bg', base);
   } catch { /* image from another site can't be read — keep white text */ }
 }
+const toneCaptions = boardEl => {
+  for (const inner of $$('.inner.blurred', boardEl)) {
+    const img = inner.querySelector('img');
+    if (img && img.complete && img.naturalWidth) captionTone(inner, img);
+  }
+};
 
 /* =========================================================
    Click-to-zoom: the image lifts out of the grid to the centre of
