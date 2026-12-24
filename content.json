@@ -4,7 +4,7 @@
   "title": "Juan Juarez — Architecture Portfolio",
   "email": "juanjuarezarc@gmail.com",
   "footer": "© 2026 Juan Juarez",
-  "resume": "",
+  "resume": "/uploads/juan-juarez-resume.pdf",
   "fonts": {
    "subtitle": "Archivo",
    "small": "Archivo",
@@ -1270,26 +1270,9 @@
      "label": true
     },
     {
-     "id": "ckad66tl",
-     "type": "image",
-     "x": 0,
-     "y": 28,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261223-liv1zcw0.webp",
-     "caption": "Site plan",
-     "variants": {
-      "800": "/uploads/sized/20261223-liv1zcw0-800.jpg",
-      "1200": "/uploads/sized/20261223-liv1zcw0-1200.jpg",
-      "1600": "/uploads/sized/20261223-liv1zcw0-1600.jpg",
-      "w": 2800
-     },
-     "label": true
-    },
-    {
      "id": "5a23zjey",
      "type": "image",
-     "x": 6,
+     "x": 0,
      "y": 28,
      "w": 6,
      "h": 4,
@@ -1307,7 +1290,7 @@
      "id": "s7p4esof",
      "type": "image",
      "x": 0,
-     "y": 33,
+     "y": 47,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-bxnnp88x.webp",
@@ -1318,13 +1301,13 @@
       "1600": "/uploads/sized/20261222-bxnnp88x-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "ynauirn6",
      "type": "image",
      "x": 6,
-     "y": 33,
+     "y": 28,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-vzaqvnpa.webp",
@@ -1341,7 +1324,7 @@
      "id": "irefue1d",
      "type": "image",
      "x": 0,
-     "y": 39,
+     "y": 34,
      "w": 12,
      "h": 5,
      "src": "/uploads/20261222-qe12u0pw.webp",
@@ -1358,7 +1341,7 @@
      "id": "v6n8ix29",
      "type": "image",
      "x": 0,
-     "y": 45,
+     "y": 40,
      "w": 12,
      "h": 5,
      "src": "/uploads/20261222-ejn82plm.webp",
@@ -1374,8 +1357,8 @@
     {
      "id": "6qo59csr",
      "type": "image",
-     "x": 0,
-     "y": 52,
+     "x": 6,
+     "y": 47,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-trpfz0a0.webp",
@@ -1386,15 +1369,15 @@
       "1600": "/uploads/sized/20261223-trpfz0a0-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "2xacp80v",
      "type": "image",
-     "x": 6,
+     "x": 0,
      "y": 52,
-     "w": 3,
-     "h": 4,
+     "w": 6,
+     "h": 5,
      "src": "/uploads/20261223-06fyz41d.webp",
      "caption": "Circulation",
      "variants": {
@@ -1403,15 +1386,16 @@
       "1600": "/uploads/sized/20261223-06fyz41d-1600.jpg",
       "w": 1660
      },
-     "label": true
+     "label": "under",
+     "fit": "contain"
     },
     {
      "id": "o9ufq48k",
      "type": "image",
-     "x": 9,
+     "x": 6,
      "y": 52,
-     "w": 3,
-     "h": 4,
+     "w": 6,
+     "h": 5,
      "src": "/uploads/20261223-nlgns80c.webp",
      "caption": "Program",
      "variants": {
@@ -1420,13 +1404,14 @@
       "1600": "/uploads/sized/20261223-nlgns80c-1600.jpg",
       "w": 1658
      },
-     "label": true
+     "label": "under",
+     "fit": "contain"
     },
     {
      "id": "shkkq03z",
      "type": "image",
      "x": 0,
-     "y": 58,
+     "y": 59,
      "w": 12,
      "h": 4,
      "src": "/uploads/20261223-mjvbmnyk.jpg",
@@ -1439,42 +1424,10 @@
      }
     },
     {
-     "id": "q5w5i75y",
-     "type": "image",
-     "x": 0,
-     "y": 62,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261222-2aytecsw.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-2aytecsw-800.jpg",
-      "1200": "/uploads/sized/20261222-2aytecsw-1200.jpg",
-      "1600": "/uploads/sized/20261222-2aytecsw-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
-     "id": "s3y1ukf0",
-     "type": "image",
-     "x": 6,
-     "y": 62,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261222-34ueruti.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-34ueruti-800.jpg",
-      "1200": "/uploads/sized/20261222-34ueruti-1200.jpg",
-      "1600": "/uploads/sized/20261222-34ueruti-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
      "id": "b6miw257",
      "type": "text",
      "x": 0,
-     "y": 68,
+     "y": 65,
      "w": 8,
      "h": 1,
      "size": "m",
@@ -1484,7 +1437,7 @@
      "id": "hvyvxxls",
      "type": "image",
      "x": 0,
-     "y": 69,
+     "y": 66,
      "w": 12,
      "h": 8,
      "src": "/uploads/20261223-mvceln53.jpg",
@@ -1500,7 +1453,7 @@
      "id": "lo79fjfy",
      "type": "image",
      "x": 0,
-     "y": 78,
+     "y": 74,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-nt9d1gfw.jpg",
@@ -1513,26 +1466,10 @@
      }
     },
     {
-     "id": "d76b6gz0",
-     "type": "image",
-     "x": 6,
-     "y": 78,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261223-yckb83lo.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261223-yckb83lo-800.jpg",
-      "1200": "/uploads/sized/20261223-yckb83lo-1200.jpg",
-      "1600": "/uploads/sized/20261223-yckb83lo-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
      "id": "iyy0kw2h",
      "type": "image",
-     "x": 0,
-     "y": 82,
+     "x": 6,
+     "y": 74,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-r9ooecko.jpg",
@@ -1545,26 +1482,10 @@
      }
     },
     {
-     "id": "gy0syd1x",
-     "type": "image",
-     "x": 6,
-     "y": 82,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261223-m8uor1ov.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261223-m8uor1ov-800.jpg",
-      "1200": "/uploads/sized/20261223-m8uor1ov-1200.jpg",
-      "1600": "/uploads/sized/20261223-m8uor1ov-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
      "id": "8uia7fht",
      "type": "text",
      "x": 0,
-     "y": 88,
+     "y": 80,
      "w": 8,
      "h": 1,
      "size": "m",
@@ -1574,7 +1495,7 @@
      "id": "wfxjrp6c",
      "type": "image",
      "x": 0,
-     "y": 89,
+     "y": 81,
      "w": 12,
      "h": 8,
      "src": "/uploads/20261222-r3dh5lgv.jpg",
@@ -1590,9 +1511,9 @@
      "id": "nys9fpp4",
      "type": "image",
      "x": 0,
-     "y": 98,
-     "w": 6,
-     "h": 4,
+     "y": 89,
+     "w": 7,
+     "h": 5,
      "src": "/uploads/20261223-ya2ti1i6.jpg",
      "caption": "",
      "variants": {
@@ -1603,75 +1524,11 @@
      }
     },
     {
-     "id": "u0331u5o",
-     "type": "image",
-     "x": 6,
-     "y": 98,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261222-0qnjpdrn.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-0qnjpdrn-800.jpg",
-      "1200": "/uploads/sized/20261222-0qnjpdrn-1200.jpg",
-      "1600": "/uploads/sized/20261222-0qnjpdrn-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
-     "id": "khnb945q",
-     "type": "image",
-     "x": 0,
-     "y": 102,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261222-8nmj8s5p.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-8nmj8s5p-800.jpg",
-      "1200": "/uploads/sized/20261222-8nmj8s5p-1200.jpg",
-      "1600": "/uploads/sized/20261222-8nmj8s5p-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
-     "id": "jr5rstsn",
-     "type": "image",
-     "x": 6,
-     "y": 102,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261222-3skuj4n4.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-3skuj4n4-800.jpg",
-      "1200": "/uploads/sized/20261222-3skuj4n4-1200.jpg",
-      "1600": "/uploads/sized/20261222-3skuj4n4-1600.jpg",
-      "w": 2800
-     }
-    },
-    {
-     "id": "6cgwkan1",
-     "type": "image",
-     "x": 0,
-     "y": 107,
-     "w": 4,
-     "h": 5,
-     "src": "/uploads/20261222-6i6ozcdt.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-6i6ozcdt-800.jpg",
-      "1200": "/uploads/sized/20261222-6i6ozcdt-1200.jpg",
-      "1600": "/uploads/sized/20261222-6i6ozcdt-1600.jpg",
-      "w": 2133
-     }
-    },
-    {
      "id": "dy5gyx6c",
      "type": "image",
-     "x": 4,
-     "y": 107,
-     "w": 4,
+     "x": 7,
+     "y": 89,
+     "w": 5,
      "h": 5,
      "src": "/uploads/20261223-bpenh63e.jpg",
      "caption": "",
@@ -1680,22 +1537,6 @@
       "1200": "/uploads/sized/20261223-bpenh63e-1200.jpg",
       "1600": "/uploads/sized/20261223-bpenh63e-1600.jpg",
       "w": 2560
-     }
-    },
-    {
-     "id": "ua13jbai",
-     "type": "image",
-     "x": 8,
-     "y": 107,
-     "w": 4,
-     "h": 5,
-     "src": "/uploads/20261222-rfb2hnrx.jpg",
-     "caption": "",
-     "variants": {
-      "800": "/uploads/sized/20261222-rfb2hnrx-800.jpg",
-      "1200": "/uploads/sized/20261222-rfb2hnrx-1200.jpg",
-      "1600": "/uploads/sized/20261222-rfb2hnrx-1600.jpg",
-      "w": 2304
      }
     }
    ]
