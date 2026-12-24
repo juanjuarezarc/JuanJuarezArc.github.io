@@ -828,8 +828,8 @@ function itemEl(it, i) {
       const c = document.createElement('span');
       c.className = 'cap';
       c.textContent = it.caption;
-      if (it.label) c.classList.add('label', { bottom: 'low', under: 'under' }[it.label] || 'high');   // a drawing's name: always visible, in the emptier left corner or underneath
-      (it.label === 'under' ? el : inner).appendChild(c);
+      if (it.label) c.classList.add('label');       // a drawing's name: always visible, just under its right corner
+      (it.label ? el : inner).appendChild(c);
       if (it.sub && it.blur) {                      // one line under a Work tile's title, e.g. "K–5 elementary school"
         const s = document.createElement('span');
         s.className = 'cap cap-sub';
@@ -858,19 +858,19 @@ function place(el, it, m) {
 
 function sizeBoard(boardEl, m, minPx = 0, b = boardOf(boardEl)) {
   const rows = bottomOf(b) + (editing ? 3 : 0);
-  boardEl.style.height = `${Math.max(rows * m.cell - m.gap, minPx, 0)}px`;
+  boardEl.style.height = `${Math.max(!editing && minPx ? minPx : rows * m.cell - m.gap, 0)}px`;
 }
 
-/* Project pages: a row left blank between blocks is a pause, so it opens up more than one plain
-   row, and a double blank row (a new section) opens up much more. Side by side work stays aligned.
+/* Project pages: a row left blank between blocks is a small pause, and two or more start a new
+   section. Each always opens the same amount, so the rhythm is even down every page.
    Owner mode shows the true grid positions, so blocks land where they are dropped. */
-const PAUSE = 0.6, SECTION = 1.1;   // extra room, in rows, for a single / double blank row
+const PAUSE = 0.45, SECTION = 1.1;   // how far a single / double blank row really opens, in rows
 function breathe(boardEl, b, m) {
   if (route.type !== 'project' || boardEl.dataset.board !== route.slug) return [];
   const out = [];
   let end = null;
   for (const it of b.items.slice().sort((p, q) => p.y - q.y)) {
-    if (end !== null && it.y > end) out.push({ line: it.y, extra: (it.y - end >= 2 ? SECTION : PAUSE) * m.cell });
+    if (end !== null && it.y > end) out.push({ line: it.y, extra: (it.y - end >= 2 ? Math.max(SECTION * m.cell, 48) : Math.max(PAUSE * m.cell, 22)) - (it.y - end) * m.cell });
     end = Math.max(end === null ? 0 : end, it.y + it.h);
   }
   return out;
@@ -885,6 +885,9 @@ function fitText(boardEl, b, m) {
   const grow = [];
   if (!editing) {
     grow.push(...breathe(boardEl, b, m));
+    // a drawing's name sits under it, so whatever starts below makes room for that line
+    const lane = m.gap < 12 ? 10 : 14;
+    for (const line of new Set(b.items.filter(x => x.label && x.caption).map(x => x.y + x.h))) grow.push({ line, extra: lane, lane: true });
     for (const el of $$('.item.text', boardEl)) {
       const it = b.items.find(x => x.id === el.dataset.id);
       if (!it) continue;
@@ -900,9 +903,11 @@ function fitText(boardEl, b, m) {
     if (!it) continue;
     const dy = grow.reduce((sum, g) => sum + (it.y >= g.line ? g.extra : 0), 0);
     const own = grow.find(g => g.it === it);
-    const h = it.h * m.cell - m.gap + (own ? own.extra : 0);
+    // a tall picture beside such a line stretches by it, so both columns still end level
+    const span = it.type === 'image' ? grow.reduce((sum, g) => sum + (g.lane && g.line > it.y && g.line < it.y + it.h ? g.extra : 0), 0) : 0;
+    const h = it.h * m.cell - m.gap + (own ? own.extra : 0) + span;
     if (dy) el.style.transform = `translate(${it.x * m.cell}px, ${it.y * m.cell + dy}px)`;
-    if (own) el.style.height = `${h}px`;
+    if (own || span) el.style.height = `${h}px`;
     bottom = Math.max(bottom, it.y * m.cell + dy + h);
   }
   return bottom;

@@ -279,75 +279,75 @@
      "id": "p3",
      "type": "image",
      "x": 0,
-     "y": 23,
+     "y": 21,
      "w": 6,
      "h": 8,
      "caption": "Section",
-     "src": "/uploads/20261223-gjo1f2f0.webp",
+     "src": "/uploads/20261224-zxmnyx42.webp",
      "variants": {
-      "800": "/uploads/sized/20261223-gjo1f2f0-800.jpg",
-      "1200": "/uploads/sized/20261223-gjo1f2f0-1200.jpg",
-      "1600": "/uploads/sized/20261223-gjo1f2f0-1600.jpg",
-      "w": 2400
+      "800": "/uploads/sized/20261224-zxmnyx42-800.jpg",
+      "1200": "/uploads/sized/20261224-zxmnyx42-1200.jpg",
+      "1600": "/uploads/sized/20261224-zxmnyx42-1600.jpg",
+      "w": 2384
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "wcrla5z2",
      "type": "image",
      "x": 6,
-     "y": 23,
+     "y": 21,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261223-rzbdr1sf.webp",
+     "src": "/uploads/20261224-o3n4ys36.webp",
      "caption": "Floor 11",
      "variants": {
-      "800": "/uploads/sized/20261223-rzbdr1sf-800.jpg",
-      "1200": "/uploads/sized/20261223-rzbdr1sf-1200.jpg",
-      "1600": "/uploads/sized/20261223-rzbdr1sf-1600.jpg",
-      "w": 2800
+      "800": "/uploads/sized/20261224-o3n4ys36-800.jpg",
+      "1200": "/uploads/sized/20261224-o3n4ys36-1200.jpg",
+      "1600": "/uploads/sized/20261224-o3n4ys36-1600.jpg",
+      "w": 2792
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "fmsvbe71",
      "type": "image",
      "x": 6,
-     "y": 27,
+     "y": 25,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261223-vsk2e6yw.webp",
+     "src": "/uploads/20261224-rll9gasb.webp",
      "caption": "Ground floor",
      "variants": {
-      "800": "/uploads/sized/20261223-vsk2e6yw-800.jpg",
-      "1200": "/uploads/sized/20261223-vsk2e6yw-1200.jpg",
-      "1600": "/uploads/sized/20261223-vsk2e6yw-1600.jpg",
-      "w": 2800
+      "800": "/uploads/sized/20261224-rll9gasb-800.jpg",
+      "1200": "/uploads/sized/20261224-rll9gasb-1200.jpg",
+      "1600": "/uploads/sized/20261224-rll9gasb-1600.jpg",
+      "w": 2792
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "8w7hoaee",
      "type": "image",
      "x": 6,
-     "y": 32,
+     "y": 29,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261223-j6gj1kn1.webp",
+     "src": "/uploads/20261224-nckb65n4.webp",
      "caption": "Lower basement",
      "variants": {
-      "800": "/uploads/sized/20261223-j6gj1kn1-800.jpg",
-      "1200": "/uploads/sized/20261223-j6gj1kn1-1200.jpg",
-      "1600": "/uploads/sized/20261223-j6gj1kn1-1600.jpg",
-      "w": 2800
+      "800": "/uploads/sized/20261224-nckb65n4-800.jpg",
+      "1200": "/uploads/sized/20261224-nckb65n4-1200.jpg",
+      "1600": "/uploads/sized/20261224-nckb65n4-1600.jpg",
+      "w": 2784
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "reyw5zyn",
      "type": "image",
-     "x": 0,
-     "y": 58,
+     "x": 6,
+     "y": 69,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261224-airclean4.jpg",
@@ -362,10 +362,10 @@
     {
      "id": "1aqxtc3m",
      "type": "image",
-     "x": 6,
-     "y": 63,
-     "w": 6,
-     "h": 4,
+     "x": 0,
+     "y": 58,
+     "w": 12,
+     "h": 7,
      "src": "/uploads/20261224-airclean1.jpg",
      "caption": "",
      "variants": {
@@ -378,8 +378,8 @@
     {
      "id": "j9ih8f5g",
      "type": "image",
-     "x": 6,
-     "y": 58,
+     "x": 0,
+     "y": 69,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261224-airclean3.jpg",
@@ -394,8 +394,8 @@
     {
      "id": "6bomvyu2",
      "type": "image",
-     "x": 0,
-     "y": 63,
+     "x": 6,
+     "y": 65,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261224-airclean2.jpg",
@@ -411,7 +411,7 @@
      "id": "2cv8ckqw",
      "type": "image",
      "x": 0,
-     "y": 14,
+     "y": 12,
      "w": 12,
      "h": 7,
      "embed": "vimeo:1234494556",
@@ -421,7 +421,7 @@
      "id": "h2pt9a15",
      "type": "image",
      "x": 0,
-     "y": 43,
+     "y": 44,
      "w": 4,
      "h": 6,
      "src": "/uploads/20261009-7qwataxs.jpg",
@@ -437,7 +437,7 @@
      "id": "ijwg1esr",
      "type": "image",
      "x": 4,
-     "y": 43,
+     "y": 44,
      "w": 4,
      "h": 6,
      "src": "/uploads/20261009-gvxo1t8r.jpg",
@@ -453,7 +453,7 @@
      "id": "p8ftaehs",
      "type": "image",
      "x": 8,
-     "y": 43,
+     "y": 44,
      "w": 4,
      "h": 6,
      "src": "/uploads/20261009-z5g8f3d7.jpg",
@@ -532,8 +532,8 @@
     {
      "id": "0r4r23ma",
      "type": "image",
-     "x": 6,
-     "y": 37,
+     "x": 0,
+     "y": 65,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261009-jd2r7zt5.png",
@@ -547,35 +547,35 @@
      "id": "its92341",
      "type": "image",
      "x": 0,
-     "y": 37,
-     "w": 6,
-     "h": 4,
-     "src": "/uploads/20261009-iff7q4w7.png",
+     "y": 34,
+     "w": 12,
+     "h": 8,
+     "src": "/uploads/20261224-ym9qnle4.webp",
      "caption": "Airflow diagram",
      "variants": {
-      "800": "/uploads/sized/20261009-iff7q4w7-800.jpg",
-      "1200": "/uploads/sized/20261009-iff7q4w7-1200.jpg",
-      "1600": "/uploads/sized/20261009-iff7q4w7-1600.jpg",
-      "w": 2592
+      "800": "/uploads/sized/20261224-ym9qnle4-800.jpg",
+      "1200": "/uploads/sized/20261224-ym9qnle4-1200.jpg",
+      "1600": "/uploads/sized/20261224-ym9qnle4-1600.jpg",
+      "w": 3000
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "o8ieiw03",
      "type": "image",
      "x": 0,
-     "y": 32,
+     "y": 29,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261009-wstj8idl.webp",
+     "src": "/uploads/20261224-vmvjg86h.webp",
      "caption": "Construction detail",
      "variants": {
-      "800": "/uploads/sized/20261009-wstj8idl-800.jpg",
-      "1200": "/uploads/sized/20261009-wstj8idl-1200.jpg",
-      "1600": "/uploads/sized/20261009-wstj8idl-1600.jpg",
-      "w": 2800
+      "800": "/uploads/sized/20261224-vmvjg86h-800.jpg",
+      "1200": "/uploads/sized/20261224-vmvjg86h-1200.jpg",
+      "1600": "/uploads/sized/20261224-vmvjg86h-1600.jpg",
+      "w": 2792
      },
-     "label": true
+     "label": "under"
     }
    ]
   },
@@ -613,22 +613,39 @@
      "x": 0,
      "y": 12,
      "w": 12,
-     "h": 8,
-     "caption": "Sections A and B",
-     "src": "/uploads/20261024-6khpee2h.webp",
+     "h": 2,
+     "caption": "Section A",
+     "src": "/uploads/20261224-0q20uu87.webp",
      "variants": {
-      "800": "/uploads/sized/20261024-6khpee2h-800.jpg",
-      "1200": "/uploads/sized/20261024-6khpee2h-1200.jpg",
-      "1600": "/uploads/sized/20261024-6khpee2h-1600.jpg",
+      "800": "/uploads/sized/20261224-0q20uu87-800.jpg",
+      "1200": "/uploads/sized/20261224-0q20uu87-1200.jpg",
+      "1600": "/uploads/sized/20261224-0q20uu87-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
+    },
+    {
+     "id": "2frzlg1x",
+     "type": "image",
+     "x": 0,
+     "y": 14,
+     "w": 12,
+     "h": 2,
+     "caption": "Section B",
+     "src": "/uploads/20261224-omld2nm8.webp",
+     "variants": {
+      "800": "/uploads/sized/20261224-omld2nm8-800.jpg",
+      "1200": "/uploads/sized/20261224-omld2nm8-1200.jpg",
+      "1600": "/uploads/sized/20261224-omld2nm8-1600.jpg",
+      "w": 2800
+     },
+     "label": "under"
     },
     {
      "id": "u60msflt",
      "type": "image",
-     "x": 6,
-     "y": 21,
+     "x": 0,
+     "y": 25,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-8tbeejah.webp",
@@ -639,13 +656,13 @@
       "1600": "/uploads/sized/20261223-8tbeejah-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "a8bb94go",
      "type": "image",
-     "x": 0,
-     "y": 26,
+     "x": 6,
+     "y": 25,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-azwmxhhh.webp",
@@ -656,15 +673,15 @@
       "1600": "/uploads/sized/20261223-azwmxhhh-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "62yy84it",
      "type": "image",
      "x": 0,
-     "y": 21,
-     "w": 6,
-     "h": 4,
+     "y": 17,
+     "w": 12,
+     "h": 8,
      "src": "/uploads/20261223-0s8zhdtv.webp",
      "caption": "Ground plan",
      "variants": {
@@ -673,39 +690,39 @@
       "1600": "/uploads/sized/20261223-0s8zhdtv-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "ys34kvi2",
      "type": "image",
-     "x": 8,
-     "y": 28,
-     "w": 3,
-     "h": 2,
-     "src": "/uploads/20261024-s7259jov.webp",
+     "x": 0,
+     "y": 29,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261224-if625vij.webp",
      "caption": "Pressure diagram",
      "variants": {
-      "800": "/uploads/sized/20261024-s7259jov-800.jpg",
-      "1200": "/uploads/sized/20261024-s7259jov-1200.jpg",
-      "1600": "/uploads/sized/20261024-s7259jov-1600.jpg",
-      "w": 1916
+      "800": "/uploads/sized/20261224-if625vij-800.jpg",
+      "1200": "/uploads/sized/20261224-if625vij-1200.jpg",
+      "1600": "/uploads/sized/20261224-if625vij-1600.jpg",
+      "w": 2069
      },
      "label": "under"
     },
     {
      "id": "4utreuun",
      "type": "image",
-     "x": 8,
-     "y": 26,
-     "w": 3,
-     "h": 2,
-     "src": "/uploads/20261024-jbogt509.png",
+     "x": 6,
+     "y": 29,
+     "w": 6,
+     "h": 4,
+     "src": "/uploads/20261224-ntsaqden.webp",
      "caption": "",
      "variants": {
-      "800": "/uploads/sized/20261024-jbogt509-800.jpg",
-      "1200": "/uploads/sized/20261024-jbogt509-1200.jpg",
-      "1600": "/uploads/sized/20261024-jbogt509-1600.jpg",
-      "w": 3300
+      "800": "/uploads/sized/20261224-ntsaqden-800.jpg",
+      "1200": "/uploads/sized/20261224-ntsaqden-1200.jpg",
+      "1600": "/uploads/sized/20261224-ntsaqden-1600.jpg",
+      "w": 2800
      }
     },
     {
@@ -726,7 +743,7 @@
      "id": "krj9imqu",
      "type": "image",
      "x": 0,
-     "y": 48,
+     "y": 49,
      "w": 4,
      "h": 5,
      "src": "/uploads/20261025-e0dsd7o5.jpg",
@@ -740,7 +757,7 @@
      "id": "wo5g4l0n",
      "type": "image",
      "x": 4,
-     "y": 48,
+     "y": 49,
      "w": 4,
      "h": 5,
      "src": "/uploads/20261025-n7abub7k.jpg",
@@ -754,7 +771,7 @@
      "id": "dy3o8wws",
      "type": "image",
      "x": 8,
-     "y": 48,
+     "y": 49,
      "w": 4,
      "h": 5,
      "src": "/uploads/20261025-v2i8wg9w.jpg",
@@ -796,7 +813,7 @@
      "id": "uhcweimw",
      "type": "image",
      "x": 0,
-     "y": 32,
+     "y": 35,
      "w": 12,
      "h": 7,
      "src": "/uploads/20261025-8wxwjify.webp",
@@ -812,7 +829,7 @@
      "id": "1x6sbw07",
      "type": "image",
      "x": 0,
-     "y": 40,
+     "y": 42,
      "w": 12,
      "h": 7,
      "src": "/uploads/20261025-ja61c3kc.webp",
@@ -863,10 +880,10 @@
     {
      "id": "rhh823hb",
      "type": "image",
-     "x": 3,
-     "y": 15,
-     "w": 6,
-     "h": 4,
+     "x": 0,
+     "y": 16,
+     "w": 12,
+     "h": 8,
      "src": "/uploads/20261111-1mmqe4qj.jpg",
      "caption": "Exploded axon",
      "variants": {
@@ -875,7 +892,6 @@
       "1600": "/uploads/sized/20261111-1mmqe4qj-1600.jpg",
       "w": 2800
      },
-     "fit": "contain",
      "z": 1,
      "bg": "#ffffff",
      "crop": {
@@ -883,13 +899,13 @@
       "y": 50,
       "z": 0.82
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "g6i49b7a",
      "type": "image",
      "x": 0,
-     "y": 34,
+     "y": 38,
      "w": 4,
      "h": 3,
      "src": "/uploads/20261111-rz4396kl.webp",
@@ -905,7 +921,7 @@
      "id": "kd30k2wx",
      "type": "image",
      "x": 8,
-     "y": 34,
+     "y": 38,
      "w": 4,
      "h": 3,
      "src": "/uploads/20261111-zy9629be.webp",
@@ -921,7 +937,7 @@
      "id": "vfqajbkx",
      "type": "image",
      "x": 4,
-     "y": 34,
+     "y": 38,
      "w": 4,
      "h": 3,
      "src": "/uploads/20261111-ddbv20jl.webp",
@@ -937,7 +953,7 @@
      "id": "wsfnf4pd",
      "type": "image",
      "x": 0,
-     "y": 37,
+     "y": 41,
      "w": 4,
      "h": 3,
      "src": "/uploads/20261111-2kffy7ui.webp",
@@ -953,7 +969,7 @@
      "id": "jt83une3",
      "type": "image",
      "x": 4,
-     "y": 37,
+     "y": 41,
      "w": 4,
      "h": 3,
      "src": "/uploads/20261111-29qwwbhw.webp",
@@ -969,7 +985,7 @@
      "id": "ebi80sf6",
      "type": "image",
      "x": 8,
-     "y": 37,
+     "y": 41,
      "w": 4,
      "h": 3,
      "src": "/uploads/20261111-hvdk59hs.webp",
@@ -984,10 +1000,10 @@
     {
      "id": "sdjdt0x7",
      "type": "image",
-     "x": 6,
-     "y": 27,
+     "x": 3,
+     "y": 31,
      "w": 3,
-     "h": 3,
+     "h": 2,
      "src": "/uploads/20261111-qnim61aw.webp",
      "caption": "",
      "variants": {
@@ -999,17 +1015,18 @@
      "crop": {
       "x": 50,
       "y": 50,
-      "z": 0.73
+      "z": 0.88
      },
-     "bg": "#000000"
+     "bg": "#000000",
+     "fit": "contain"
     },
     {
      "id": "o599yiwm",
      "type": "image",
      "x": 0,
-     "y": 20,
-     "w": 6,
-     "h": 6,
+     "y": 26,
+     "w": 7,
+     "h": 5,
      "src": "/uploads/20261111-h83gm8tt.webp",
      "caption": "",
      "variants": {
@@ -1023,16 +1040,15 @@
       "y": 53,
       "z": 0.71
      },
-     "bg": "#000000",
-     "fit": "cover"
+     "bg": "#000000"
     },
     {
      "id": "jd1he6mx",
      "type": "image",
-     "x": 6,
-     "y": 30,
+     "x": 9,
+     "y": 31,
      "w": 3,
-     "h": 3,
+     "h": 2,
      "src": "/uploads/20261111-84ttvi06.webp",
      "caption": "",
      "variants": {
@@ -1042,21 +1058,21 @@
       "w": 2800
      },
      "z": 3,
-     "fit": "contain",
      "crop": {
-      "x": 61.2,
+      "x": 50,
       "y": 50,
-      "z": 1.16
+      "z": 0.88
      },
-     "bg": "#000000"
+     "bg": "#000000",
+     "fit": "contain"
     },
     {
      "id": "1smjty3w",
      "type": "image",
-     "x": 0,
-     "y": 30,
+     "x": 6,
+     "y": 31,
      "w": 3,
-     "h": 3,
+     "h": 2,
      "src": "/uploads/20261111-4rn9wh7i.webp",
      "caption": "",
      "variants": {
@@ -1065,16 +1081,21 @@
       "1600": "/uploads/sized/20261111-4rn9wh7i-1600.jpg",
       "w": 2800
      },
+     "bg": "#000000",
      "fit": "contain",
-     "bg": "#000000"
+     "crop": {
+      "x": 50,
+      "y": 50,
+      "z": 0.88
+     }
     },
     {
      "id": "xs0odmyz",
      "type": "image",
      "x": 0,
-     "y": 27,
+     "y": 31,
      "w": 3,
-     "h": 3,
+     "h": 2,
      "src": "/uploads/20261111-xvd41tan.webp",
      "caption": "",
      "variants": {
@@ -1083,21 +1104,21 @@
       "1600": "/uploads/sized/20261111-xvd41tan-1600.jpg",
       "w": 2800
      },
-     "fit": "contain",
      "bg": "#000000",
      "crop": {
       "x": 50,
       "y": 50,
-      "z": 1.05
-     }
+      "z": 0.88
+     },
+     "fit": "contain"
     },
     {
      "id": "f9hv2ip9",
      "type": "image",
-     "x": 6,
-     "y": 20,
-     "w": 6,
-     "h": 6,
+     "x": 7,
+     "y": 26,
+     "w": 5,
+     "h": 5,
      "src": "/uploads/20261111-8k77bq0t.webp",
      "caption": "",
      "variants": {
@@ -1117,7 +1138,7 @@
      "id": "jffsy57w",
      "type": "image",
      "x": 9,
-     "y": 30,
+     "y": 33,
      "w": 3,
      "h": 3,
      "src": "/uploads/20261111-6nenbhhz.webp",
@@ -1129,7 +1150,6 @@
       "w": 2400
      },
      "z": 2,
-     "fit": "contain",
      "bg": "#000000",
      "crop": {
       "x": 50,
@@ -1140,8 +1160,8 @@
     {
      "id": "5tlfxpxh",
      "type": "image",
-     "x": 9,
-     "y": 27,
+     "x": 3,
+     "y": 33,
      "w": 3,
      "h": 3,
      "src": "/uploads/20261111-hv35jto2.webp",
@@ -1162,8 +1182,8 @@
     {
      "id": "qc330ana",
      "type": "image",
-     "x": 3,
-     "y": 30,
+     "x": 6,
+     "y": 33,
      "w": 3,
      "h": 3,
      "src": "/uploads/20261111-2l3k6pmu.webp",
@@ -1174,7 +1194,6 @@
       "1600": "/uploads/sized/20261111-2l3k6pmu-1600.jpg",
       "w": 2400
      },
-     "fit": "contain",
      "bg": "#030303",
      "crop": {
       "x": 74.8,
@@ -1186,8 +1205,8 @@
     {
      "id": "n3cttk15",
      "type": "image",
-     "x": 3,
-     "y": 27,
+     "x": 0,
+     "y": 33,
      "w": 3,
      "h": 3,
      "src": "/uploads/20261111-5wdkl6mw.webp",
@@ -1198,7 +1217,6 @@
       "1600": "/uploads/sized/20261111-5wdkl6mw-1600.jpg",
       "w": 2800
      },
-     "fit": "contain",
      "crop": {
       "x": 50,
       "y": 50,
@@ -1209,10 +1227,10 @@
     {
      "id": "8wa0zoiw",
      "type": "image",
-     "x": 3,
+     "x": 0,
      "y": 12,
-     "w": 6,
-     "h": 3,
+     "w": 12,
+     "h": 4,
      "src": "/uploads/20261111-c87yhxga.jpg",
      "caption": "Axonometric studies",
      "variants": {
@@ -1221,13 +1239,12 @@
       "1600": "/uploads/sized/20261111-c87yhxga-1600.jpg",
       "w": 2800
      },
-     "fit": "contain",
      "crop": {
       "x": 50,
       "y": 50,
       "z": 0.95
      },
-     "label": true
+     "label": "under"
     }
    ]
   },
@@ -1274,13 +1291,13 @@
       "1600": "/uploads/sized/20261222-4urgebac-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "uuidhlw5",
      "type": "image",
      "x": 0,
-     "y": 18,
+     "y": 17,
      "w": 6,
      "h": 8,
      "src": "/uploads/20261223-zggi21jn.webp",
@@ -1291,13 +1308,13 @@
       "1600": "/uploads/sized/20261223-zggi21jn-1600.jpg",
       "w": 2416
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "vr43xpr6",
      "type": "image",
      "x": 6,
-     "y": 18,
+     "y": 17,
      "w": 6,
      "h": 8,
      "src": "/uploads/20261223-is84p2ki.webp",
@@ -1308,13 +1325,13 @@
       "1600": "/uploads/sized/20261223-is84p2ki-1600.jpg",
       "w": 2416
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "5a23zjey",
      "type": "image",
      "x": 0,
-     "y": 28,
+     "y": 25,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-o2qh147x.webp",
@@ -1325,21 +1342,21 @@
       "1600": "/uploads/sized/20261223-o2qh147x-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "s7p4esof",
      "type": "image",
      "x": 0,
-     "y": 47,
+     "y": 41,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261222-bxnnp88x.webp",
+     "src": "/uploads/20261224-04f6ftgl.webp",
      "caption": "Unit types A to D",
      "variants": {
-      "800": "/uploads/sized/20261222-bxnnp88x-800.jpg",
-      "1200": "/uploads/sized/20261222-bxnnp88x-1200.jpg",
-      "1600": "/uploads/sized/20261222-bxnnp88x-1600.jpg",
+      "800": "/uploads/sized/20261224-04f6ftgl-800.jpg",
+      "1200": "/uploads/sized/20261224-04f6ftgl-1200.jpg",
+      "1600": "/uploads/sized/20261224-04f6ftgl-1600.jpg",
       "w": 2800
      },
      "label": "under"
@@ -1348,7 +1365,7 @@
      "id": "ynauirn6",
      "type": "image",
      "x": 6,
-     "y": 28,
+     "y": 25,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-vzaqvnpa.webp",
@@ -1359,13 +1376,13 @@
       "1600": "/uploads/sized/20261223-vzaqvnpa-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "irefue1d",
      "type": "image",
      "x": 0,
-     "y": 34,
+     "y": 30,
      "w": 12,
      "h": 5,
      "src": "/uploads/20261222-qe12u0pw.webp",
@@ -1376,13 +1393,13 @@
       "1600": "/uploads/sized/20261222-qe12u0pw-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "v6n8ix29",
      "type": "image",
      "x": 0,
-     "y": 40,
+     "y": 35,
      "w": 12,
      "h": 5,
      "src": "/uploads/20261222-ejn82plm.webp",
@@ -1393,21 +1410,21 @@
       "1600": "/uploads/sized/20261222-ejn82plm-1600.jpg",
       "w": 2800
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "6qo59csr",
      "type": "image",
      "x": 6,
-     "y": 47,
+     "y": 41,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261223-trpfz0a0.webp",
+     "src": "/uploads/20261224-o9ddewpk.webp",
      "caption": "Project evolution",
      "variants": {
-      "800": "/uploads/sized/20261223-trpfz0a0-800.jpg",
-      "1200": "/uploads/sized/20261223-trpfz0a0-1200.jpg",
-      "1600": "/uploads/sized/20261223-trpfz0a0-1600.jpg",
+      "800": "/uploads/sized/20261224-o9ddewpk-800.jpg",
+      "1200": "/uploads/sized/20261224-o9ddewpk-1200.jpg",
+      "1600": "/uploads/sized/20261224-o9ddewpk-1600.jpg",
       "w": 2800
      },
      "label": "under"
@@ -1416,43 +1433,41 @@
      "id": "2xacp80v",
      "type": "image",
      "x": 0,
-     "y": 52,
+     "y": 45,
      "w": 6,
-     "h": 5,
-     "src": "/uploads/20261223-06fyz41d.webp",
+     "h": 6,
+     "src": "/uploads/20261224-o7v5fcc6.webp",
      "caption": "Circulation",
      "variants": {
-      "800": "/uploads/sized/20261223-06fyz41d-800.jpg",
-      "1200": "/uploads/sized/20261223-06fyz41d-1200.jpg",
-      "1600": "/uploads/sized/20261223-06fyz41d-1600.jpg",
-      "w": 1660
+      "800": "/uploads/sized/20261224-o7v5fcc6-800.jpg",
+      "1200": "/uploads/sized/20261224-o7v5fcc6-1200.jpg",
+      "1600": "/uploads/sized/20261224-o7v5fcc6-1600.jpg",
+      "w": 1909
      },
-     "label": "under",
-     "fit": "contain"
+     "label": "under"
     },
     {
      "id": "o9ufq48k",
      "type": "image",
      "x": 6,
-     "y": 52,
+     "y": 45,
      "w": 6,
-     "h": 5,
-     "src": "/uploads/20261223-nlgns80c.webp",
+     "h": 6,
+     "src": "/uploads/20261224-74wr0l4m.webp",
      "caption": "Program",
      "variants": {
-      "800": "/uploads/sized/20261223-nlgns80c-800.jpg",
-      "1200": "/uploads/sized/20261223-nlgns80c-1200.jpg",
-      "1600": "/uploads/sized/20261223-nlgns80c-1600.jpg",
-      "w": 1658
+      "800": "/uploads/sized/20261224-74wr0l4m-800.jpg",
+      "1200": "/uploads/sized/20261224-74wr0l4m-1200.jpg",
+      "1600": "/uploads/sized/20261224-74wr0l4m-1600.jpg",
+      "w": 1905
      },
-     "label": "under",
-     "fit": "contain"
+     "label": "under"
     },
     {
      "id": "shkkq03z",
      "type": "image",
      "x": 0,
-     "y": 59,
+     "y": 53,
      "w": 12,
      "h": 4,
      "src": "/uploads/20261223-mjvbmnyk.jpg",
@@ -1468,7 +1483,7 @@
      "id": "oj3fg2g6",
      "type": "image",
      "x": 0,
-     "y": 63,
+     "y": 57,
      "w": 12,
      "h": 5,
      "src": "/uploads/20261224-t0k73m7i.jpg",
@@ -1484,7 +1499,7 @@
      "id": "h86sdm56",
      "type": "image",
      "x": 0,
-     "y": 68,
+     "y": 62,
      "w": 8,
      "h": 4,
      "src": "/uploads/20261224-41bpz0u6.jpg",
@@ -1500,7 +1515,7 @@
      "id": "4pjd14i9",
      "type": "image",
      "x": 8,
-     "y": 68,
+     "y": 62,
      "w": 4,
      "h": 4,
      "src": "/uploads/20261224-1iwjxetd.jpg",
@@ -1516,7 +1531,7 @@
      "id": "q5w5i75y",
      "type": "image",
      "x": 0,
-     "y": 72,
+     "y": 66,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-2aytecsw.jpg",
@@ -1532,7 +1547,7 @@
      "id": "s3y1ukf0",
      "type": "image",
      "x": 6,
-     "y": 72,
+     "y": 66,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-34ueruti.jpg",
@@ -1545,20 +1560,10 @@
      }
     },
     {
-     "id": "b6miw257",
-     "type": "text",
-     "x": 0,
-     "y": 78,
-     "w": 8,
-     "h": 1,
-     "size": "m",
-     "html": "<p>Full building, 1/16&quot; = 1&#39;-0&quot;</p>"
-    },
-    {
      "id": "hvyvxxls",
      "type": "image",
      "x": 0,
-     "y": 79,
+     "y": 72,
      "w": 12,
      "h": 8,
      "src": "/uploads/20261223-mvceln53.jpg",
@@ -1574,7 +1579,7 @@
      "id": "lo79fjfy",
      "type": "image",
      "x": 0,
-     "y": 87,
+     "y": 80,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-nt9d1gfw.jpg",
@@ -1590,33 +1595,24 @@
      "id": "iyy0kw2h",
      "type": "image",
      "x": 6,
-     "y": 87,
+     "y": 80,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-r9ooecko.jpg",
-     "caption": "",
+     "caption": "Full building, 1/16\" = 1'-0\"",
      "variants": {
       "800": "/uploads/sized/20261223-r9ooecko-800.jpg",
       "1200": "/uploads/sized/20261223-r9ooecko-1200.jpg",
       "1600": "/uploads/sized/20261223-r9ooecko-1600.jpg",
       "w": 2800
-     }
-    },
-    {
-     "id": "8uia7fht",
-     "type": "text",
-     "x": 0,
-     "y": 93,
-     "w": 8,
-     "h": 1,
-     "size": "m",
-     "html": "<p>Chunk model, 1/8&quot; = 1&#39;-0&quot;</p>"
+     },
+     "label": "under"
     },
     {
      "id": "wfxjrp6c",
      "type": "image",
      "x": 0,
-     "y": 94,
+     "y": 85,
      "w": 12,
      "h": 8,
      "src": "/uploads/20261222-r3dh5lgv.jpg",
@@ -1632,7 +1628,7 @@
      "id": "nys9fpp4",
      "type": "image",
      "x": 0,
-     "y": 102,
+     "y": 93,
      "w": 7,
      "h": 5,
      "src": "/uploads/20261223-ya2ti1i6.jpg",
@@ -1648,17 +1644,18 @@
      "id": "dy5gyx6c",
      "type": "image",
      "x": 7,
-     "y": 102,
+     "y": 93,
      "w": 5,
      "h": 5,
      "src": "/uploads/20261223-bpenh63e.jpg",
-     "caption": "",
+     "caption": "Chunk model, 1/8\" = 1'-0\"",
      "variants": {
       "800": "/uploads/sized/20261223-bpenh63e-800.jpg",
       "1200": "/uploads/sized/20261223-bpenh63e-1200.jpg",
       "1600": "/uploads/sized/20261223-bpenh63e-1600.jpg",
       "w": 2560
-     }
+     },
+     "label": "under"
     }
    ]
   },
@@ -1704,7 +1701,7 @@
       "1600": "/uploads/sized/20261223-tw1x1udk-1600.jpg",
       "w": 2400
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "5datejh9",
@@ -1721,7 +1718,7 @@
       "1600": "/uploads/sized/20261222-yhud4udj-1600.jpg",
       "w": 2800
      },
-     "label": "bottom"
+     "label": "under"
     },
     {
      "id": "c2ip9te7",
@@ -1738,13 +1735,13 @@
       "1600": "/uploads/sized/20261222-85tallgv-1600.jpg",
       "w": 2800
      },
-     "label": "bottom"
+     "label": "under"
     },
     {
      "id": "az8j62ba",
      "type": "image",
      "x": 7,
-     "y": 22,
+     "y": 21,
      "w": 5,
      "h": 8,
      "src": "/uploads/20261222-1251uiaz.webp",
@@ -1755,15 +1752,15 @@
       "1600": "/uploads/sized/20261222-1251uiaz-1600.jpg",
       "w": 2000
      },
-     "label": true
+     "label": "under"
     },
     {
      "id": "okgxz0a1",
      "type": "image",
-     "x": 3,
-     "y": 22,
-     "w": 4,
-     "h": 3,
+     "x": 0,
+     "y": 21,
+     "w": 6,
+     "h": 4,
      "src": "/uploads/20261222-6vmykacb.webp",
      "caption": "Corona screen assembly",
      "variants": {
@@ -1778,19 +1775,19 @@
      "id": "jxvup64p",
      "type": "text",
      "x": 0,
-     "y": 26,
-     "w": 3,
-     "h": 4,
+     "y": 30,
+     "w": 6,
+     "h": 3,
      "size": "s",
      "html": "<p>1&nbsp; Insulated glass canopy on steel rafter</p><p>2&nbsp; Steel horizontal truss</p><p>3&nbsp; Steel corona frame</p><p>4&nbsp; Stainless steel tension rod</p><p>5&nbsp; Insulated glass unit, low-E</p><p>6&nbsp; Cast aluminum corona panel, bronze PVDF finish</p><p>7&nbsp; Steel mullion</p><p>8&nbsp; Stainless steel casting</p>"
     },
     {
      "id": "pyey8673",
      "type": "text",
-     "x": 4,
-     "y": 26,
-     "w": 3,
-     "h": 4,
+     "x": 7,
+     "y": 30,
+     "w": 5,
+     "h": 3,
      "size": "s",
      "html": "<p>9&nbsp; Aluminum transition mullion, structurally glazed</p><p>10&nbsp; Structural silicone sealant</p><p>11&nbsp; Vertical steel mullion</p><p>12&nbsp; Isolation gasket</p><p>13&nbsp; Steel horizontal support rail</p><p>14&nbsp; Slotted clip angle with bolts</p><p>15&nbsp; Steel corona vertical support</p>"
     },
@@ -1798,15 +1795,15 @@
      "id": "8zm1qsf7",
      "type": "image",
      "x": 0,
-     "y": 22,
-     "w": 3,
-     "h": 3,
+     "y": 25,
+     "w": 6,
+     "h": 4,
      "caption": "Glazing assembly",
-     "src": "/uploads/20261223-ikx2aq21.jpg",
+     "src": "/uploads/20261224-3sn5xe9i.webp",
      "variants": {
-      "800": "/uploads/sized/20261223-ikx2aq21-800.jpg",
-      "1200": "/uploads/sized/20261223-ikx2aq21-1200.jpg",
-      "w": 1476
+      "800": "/uploads/sized/20261224-3sn5xe9i-800.jpg",
+      "1200": "/uploads/sized/20261224-3sn5xe9i-1200.jpg",
+      "w": 1549
      },
      "label": "under"
     },
@@ -1814,7 +1811,7 @@
      "id": "g64y39mz",
      "type": "image",
      "x": 0,
-     "y": 32,
+     "y": 35,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-3hq7zeqf.jpg",
@@ -1829,7 +1826,7 @@
      "id": "ysvldrqw",
      "type": "image",
      "x": 6,
-     "y": 32,
+     "y": 35,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-vyzhmn1w.jpg",
@@ -1844,7 +1841,7 @@
      "id": "wwm34bp7",
      "type": "image",
      "x": 0,
-     "y": 36,
+     "y": 39,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-kmgzd9cl.jpg",
@@ -1859,7 +1856,7 @@
      "id": "8dwbl3w6",
      "type": "image",
      "x": 6,
-     "y": 36,
+     "y": 39,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-e27e2slp.jpg",
@@ -1920,7 +1917,7 @@
      "id": "a6t9rdgq",
      "type": "image",
      "x": 0,
-     "y": 20,
+     "y": 19,
      "w": 12,
      "h": 7,
      "src": "/uploads/20261222-g6rrlwvg.jpg",
@@ -1936,7 +1933,7 @@
      "id": "j6oo8ow9",
      "type": "image",
      "x": 0,
-     "y": 28,
+     "y": 26,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-f6dtbskd.jpg",
@@ -1952,7 +1949,7 @@
      "id": "m6pwadv3",
      "type": "image",
      "x": 6,
-     "y": 28,
+     "y": 26,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-0x1hp26s.jpg",
