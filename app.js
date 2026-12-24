@@ -176,7 +176,7 @@ async function boot() {
 
   if (location.hash) {
     const t = document.getElementById(location.hash.slice(1));
-    if (t) requestAnimationFrame(() => t.scrollIntoView());
+    if (t) { t.scrollIntoView(); requestAnimationFrame(() => t.scrollIntoView()); }
   }
   if (owner) { showDock(); }
   if (route.admin) {
@@ -211,6 +211,28 @@ function render() {
   if (editing) setEditing(true);
 }
 
+// The resume: its own screen on the home page. Rows and lines come from content.json (home.resume)
+function resumeHTML() {
+  const rows = C.home.resume || [];
+  if (!rows.length) return '';
+  const f = (key, cls) => `<span class="${cls}" data-edit="home.resume.${key}"></span>`;
+  return `<section class="zone page" id="resume">
+    <h2 class="reveal" data-edit="home.resumeTitle"></h2>
+    <div class="cv">${rows.map((r, i) => `
+      <div class="cv-row reveal">
+        <h3 data-edit="home.resume.${i}.label"></h3>
+        <div>${r.items.map((it, j) => `
+          <div class="cv-item">
+            <p class="cv-top">${f(`${i}.items.${j}.title`, 'cv-title')}${it.date ? f(`${i}.items.${j}.date`, 'cv-date') : ''}</p>
+            ${it.text ? `<div class="cv-text" data-edit="home.resume.${i}.items.${j}.text" data-rich></div>` : ''}
+          </div>`).join('')}
+        </div>
+      </div>`).join('')}
+    </div>
+    ${safeSrc(C.site.resume) ? `<a class="cv-pdf" href="${safeSrc(C.site.resume)}" target="_blank" rel="noopener">Open PDF</a>` : ''}
+  </section>`;
+}
+
 function homeHTML() {
   return `
   <section class="hero" id="top">
@@ -230,13 +252,15 @@ function homeHTML() {
     <div class="board dim" data-board="work"></div>
   </section>
 
-  <section class="zone narrow" id="about">
+  <section class="zone narrow page" id="about">
     <h2 class="reveal" data-edit="home.aboutTitle"></h2>
     <div class="prose reveal" data-edit="home.aboutText" data-rich></div>
     <div class="board side" data-board="about"></div>
   </section>
 
-  <section class="zone narrow" id="contact">
+  ${resumeHTML()}
+
+  <section class="zone narrow page" id="contact">
     <h2 class="reveal" data-edit="home.contactTitle"></h2>
     <div class="prose reveal" data-edit="home.contactText" data-rich></div>
     <a class="mail reveal" data-edit="site.email" data-mail></a>
@@ -378,8 +402,10 @@ async function editSocial(i) {
 
 function renderNav() {
   const a = $('#resumeLink');
-  a.hidden = !C.site.resume;
-  a.href = C.site.resume || '#';
+  const section = !!(C.home.resume || []).length;      // the resume section on the home page, else the PDF
+  a.hidden = !section && !C.site.resume;
+  a.href = section ? '/#resume' : C.site.resume || '#';
+  if (section) a.removeAttribute('target'); else a.target = '_blank';
 }
 
 /* ---------- project pages: full-screen top image (like apple.com/apple-vision-pro) ----------

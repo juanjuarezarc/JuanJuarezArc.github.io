@@ -30,6 +30,68 @@
   "workSub": "Selected architectural explorations",
   "aboutTitle": "ABOUT",
   "aboutText": "<p>Third-year architecture student at SCI-Arc, open to internships. I work between drawings, digital models and physical models.</p>",
+  "resumeTitle": "RESUME",
+  "resume": [
+   {
+    "label": "Education",
+    "items": [
+     {
+      "title": "Southern California Institute of Architecture (SCI-Arc)",
+      "date": "Expected 2029",
+      "text": "Bachelor of Architecture"
+     },
+     {
+      "title": "Citrus College",
+      "text": "Associate of Architecture<br>Associate of Design and Engineering Drawing Technology<br>Certificates in Architectural Design, CGI and CAD"
+     }
+    ]
+   },
+   {
+    "label": "Experience",
+    "items": [
+     {
+      "title": "Teaching Assistant, Design Immersion Days (DID)",
+      "date": "June–July 2026",
+      "text": "SCI-Arc<br>Helped around 60 high school students photograph their work, arrange their portfolios and develop their designs"
+     },
+     {
+      "title": "Library Assistant, work-study",
+      "date": "2025–Present",
+      "text": "SCI-Arc Library"
+     },
+     {
+      "title": "Operations Support",
+      "date": "2023–2025",
+      "text": "Scholastic Distribution Center"
+     }
+    ]
+   },
+   {
+    "label": "Skills",
+    "items": [
+     {
+      "title": "Rhino 3D, Revit, AutoCAD"
+     },
+     {
+      "title": "Unreal Engine, Lumion, Enscape"
+     },
+     {
+      "title": "Photoshop, Illustrator, InDesign"
+     },
+     {
+      "title": "Model making, hand drawing, model photography"
+     }
+    ]
+   },
+   {
+    "label": "Languages",
+    "items": [
+     {
+      "title": "English, Spanish"
+     }
+    ]
+   }
+  ],
   "contactTitle": "CONTACT",
   "contactText": "<p>Open to internships, collaborations and conversations.</p>"
  },
@@ -765,28 +827,7 @@
    ]
   },
   "about": {
-   "items": [
-    {
-     "id": "abexp001",
-     "type": "text",
-     "x": 0,
-     "y": 0,
-     "w": 6,
-     "h": 8,
-     "size": "m",
-     "html": "<p><b>Experience</b></p><p>Teaching Assistant, Design Immersion Days (DID)<br>SCI-Arc, June–July 2026</p><p>Taught around 60 high school students to document their work: setting up the camera, lighting and backdrop. Helped them arrange their portfolios and gave design help throughout the program.</p><p>Library Assistant, SCI-Arc Library<br>Work-study, 2025–present</p><p>Operations Support, Scholastic Distribution Center<br>2023–25</p>"
-    },
-    {
-     "id": "abedu001",
-     "type": "text",
-     "x": 6,
-     "y": 0,
-     "w": 6,
-     "h": 8,
-     "size": "m",
-     "html": "<p><b>Education</b></p><p>SCI-Arc<br>Bachelor of Architecture, expected 2029</p><p>Citrus College<br>Associate of Architecture<br>Associate of Design and Engineering Drawing Technology<br>Certificates in Architectural Design, CGI, and CAD</p><p><b>Skills</b></p><p>Rhino 3D, Revit, AutoCAD<br>Unreal Engine, Lumion, Enscape<br>Photoshop, Illustrator, InDesign</p><p>Model making, hand drawing, model photography and lighting, portfolio layout</p><p><b>Languages</b></p><p>English, native<br>Spanish, advanced</p>"
-    }
-   ]
+   "items": []
   },
   "contact": {
    "items": []
