@@ -1776,21 +1776,6 @@
      "html": "<p>9&nbsp; Aluminum transition mullion, structurally glazed</p><p>10&nbsp; Structural silicone sealant</p><p>11&nbsp; Vertical steel mullion</p><p>12&nbsp; Isolation gasket</p><p>13&nbsp; Steel horizontal support rail</p><p>14&nbsp; Slotted clip angle with bolts</p><p>15&nbsp; Steel corona vertical support</p>"
     },
     {
-     "id": "f1kgys35",
-     "type": "image",
-     "x": 0,
-     "y": 32,
-     "w": 4,
-     "h": 3,
-     "caption": "",
-     "src": "/uploads/20261223-ud4gqjlf.jpg",
-     "variants": {
-      "800": "/uploads/sized/20261223-ud4gqjlf-800.jpg",
-      "1200": "/uploads/sized/20261223-ud4gqjlf-1200.jpg",
-      "w": 1443
-     }
-    },
-    {
      "id": "8zm1qsf7",
      "type": "image",
      "x": 0,
@@ -1806,25 +1791,10 @@
      }
     },
     {
-     "id": "uumrx47z",
-     "type": "image",
-     "x": 8,
-     "y": 32,
-     "w": 4,
-     "h": 3,
-     "caption": "",
-     "src": "/uploads/20261223-p1lk4z94.jpg",
-     "variants": {
-      "800": "/uploads/sized/20261223-p1lk4z94-800.jpg",
-      "1200": "/uploads/sized/20261223-p1lk4z94-1200.jpg",
-      "w": 1555
-     }
-    },
-    {
      "id": "g64y39mz",
      "type": "image",
      "x": 0,
-     "y": 37,
+     "y": 32,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-3hq7zeqf.jpg",
@@ -1839,7 +1809,7 @@
      "id": "ysvldrqw",
      "type": "image",
      "x": 6,
-     "y": 37,
+     "y": 32,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-vyzhmn1w.jpg",
@@ -1854,7 +1824,7 @@
      "id": "wwm34bp7",
      "type": "image",
      "x": 0,
-     "y": 41,
+     "y": 36,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-kmgzd9cl.jpg",
@@ -1869,7 +1839,7 @@
      "id": "8dwbl3w6",
      "type": "image",
      "x": 6,
-     "y": 41,
+     "y": 36,
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-e27e2slp.jpg",
