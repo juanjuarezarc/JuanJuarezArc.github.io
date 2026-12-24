@@ -288,12 +288,12 @@
      "y": 58,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261224-airlit4.jpg",
+     "src": "/uploads/20261224-airclean4.jpg",
      "caption": "",
      "variants": {
-      "800": "/uploads/sized/20261224-airlit4-800.jpg",
-      "1200": "/uploads/sized/20261224-airlit4-1200.jpg",
-      "1600": "/uploads/sized/20261224-airlit4-1600.jpg",
+      "800": "/uploads/sized/20261224-airclean4-800.jpg",
+      "1200": "/uploads/sized/20261224-airclean4-1200.jpg",
+      "1600": "/uploads/sized/20261224-airclean4-1600.jpg",
       "w": 1920
      }
     },
@@ -304,12 +304,12 @@
      "y": 63,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261224-airlit1.jpg",
+     "src": "/uploads/20261224-airclean1.jpg",
      "caption": "",
      "variants": {
-      "800": "/uploads/sized/20261224-airlit1-800.jpg",
-      "1200": "/uploads/sized/20261224-airlit1-1200.jpg",
-      "1600": "/uploads/sized/20261224-airlit1-1600.jpg",
+      "800": "/uploads/sized/20261224-airclean1-800.jpg",
+      "1200": "/uploads/sized/20261224-airclean1-1200.jpg",
+      "1600": "/uploads/sized/20261224-airclean1-1600.jpg",
       "w": 1920
      }
     },
@@ -320,12 +320,12 @@
      "y": 58,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261224-airlit3.jpg",
+     "src": "/uploads/20261224-airclean3.jpg",
      "caption": "",
      "variants": {
-      "800": "/uploads/sized/20261224-airlit3-800.jpg",
-      "1200": "/uploads/sized/20261224-airlit3-1200.jpg",
-      "1600": "/uploads/sized/20261224-airlit3-1600.jpg",
+      "800": "/uploads/sized/20261224-airclean3-800.jpg",
+      "1200": "/uploads/sized/20261224-airclean3-1200.jpg",
+      "1600": "/uploads/sized/20261224-airclean3-1600.jpg",
       "w": 1920
      }
     },
@@ -336,12 +336,12 @@
      "y": 63,
      "w": 6,
      "h": 4,
-     "src": "/uploads/20261224-airlit2.jpg",
+     "src": "/uploads/20261224-airclean2.jpg",
      "caption": "",
      "variants": {
-      "800": "/uploads/sized/20261224-airlit2-800.jpg",
-      "1200": "/uploads/sized/20261224-airlit2-1200.jpg",
-      "1600": "/uploads/sized/20261224-airlit2-1600.jpg",
+      "800": "/uploads/sized/20261224-airclean2-800.jpg",
+      "1200": "/uploads/sized/20261224-airclean2-1200.jpg",
+      "1600": "/uploads/sized/20261224-airclean2-1600.jpg",
       "w": 1920
      }
     },
