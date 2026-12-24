@@ -576,3 +576,13 @@ html.lite a.inner.blurred:hover img { filter: blur(calc(var(--cell) * .26)) satu
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; filter: none; }
 }
+
+/* About on phones: one readable column instead of two tiny ones */
+@media (max-width: 640px) {
+  body:not(.editing) #about .board.side { display: block; height: auto !important; min-height: 0; }
+  body:not(.editing) #about .board.side .item { position: static; display: block; width: 100% !important; height: auto !important; min-height: 0; transform: none !important; margin: 0 0 1.8em; }
+  body:not(.editing) #about .board.side .txt { font-size: 15px; line-height: 1.5; }
+}
+/* About: a little air above each heading in the lists */
+#about .txt p:has(> b:only-child):not(:first-child) { margin-top: 1.7em; }
+#about .txt p:has(> b:only-child) + p { margin-top: .35em; }
