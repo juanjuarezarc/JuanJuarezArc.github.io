@@ -717,13 +717,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261224-ntsaqden.webp",
-     "caption": "",
+     "caption": "Chunk model cut line",
      "variants": {
       "800": "/uploads/sized/20261224-ntsaqden-800.jpg",
       "1200": "/uploads/sized/20261224-ntsaqden-1200.jpg",
       "1600": "/uploads/sized/20261224-ntsaqden-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": "under"
     },
     {
      "id": "4bwprcam",
