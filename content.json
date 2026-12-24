@@ -79,7 +79,8 @@
       "1200": "/uploads/sized/20261031-f5zzq8vs-1200.jpg",
       "1600": "/uploads/sized/20261031-f5zzq8vs-1600.jpg",
       "w": 2164
-     }
+     },
+     "sub": "K–5 elementary school"
     },
     {
      "id": "w2",
@@ -99,7 +100,8 @@
       "1600": "/uploads/sized/20261113-xg0xzbhm-1600.jpg",
       "w": 1867
      },
-     "bg": "#0c0c0c"
+     "bg": "#0c0c0c",
+     "sub": "Vertical athletic facility"
     },
     {
      "id": "w3",
@@ -118,7 +120,8 @@
      },
      "blur": true,
      "link": "p:cluster",
-     "fit": "cover"
+     "fit": "cover",
+     "sub": "48-unit housing, Los Angeles"
     },
     {
      "id": "w5",
@@ -138,7 +141,8 @@
      },
      "blur": true,
      "fit": "contain",
-     "bg": "#000000"
+     "bg": "#000000",
+     "sub": "Massing and model study"
     },
     {
      "id": "oog601bx",
@@ -156,7 +160,8 @@
       "1200": "/uploads/sized/20261223-alg2gknx-1200.jpg",
       "w": 1448
      },
-     "blur": true
+     "blur": true,
+     "sub": "Museum facade study"
     },
     {
      "id": "9dxs6tmp",
@@ -175,7 +180,8 @@
       "1200": "/uploads/sized/20261222-pkjtqax8-1200.jpg",
       "1600": "/uploads/sized/20261222-pkjtqax8-1600.jpg",
       "w": 1920
-     }
+     },
+     "sub": "Unreal Engine animation"
     }
    ]
   },
@@ -214,14 +220,15 @@
      "y": 23,
      "w": 6,
      "h": 8,
-     "caption": "Image",
+     "caption": "Section",
      "src": "/uploads/20261223-gjo1f2f0.webp",
      "variants": {
       "800": "/uploads/sized/20261223-gjo1f2f0-800.jpg",
       "1200": "/uploads/sized/20261223-gjo1f2f0-1200.jpg",
       "1600": "/uploads/sized/20261223-gjo1f2f0-1600.jpg",
       "w": 2400
-     }
+     },
+     "label": true
     },
     {
      "id": "wcrla5z2",
@@ -231,13 +238,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-rzbdr1sf.webp",
-     "caption": "",
+     "caption": "Floor 11",
      "variants": {
       "800": "/uploads/sized/20261223-rzbdr1sf-800.jpg",
       "1200": "/uploads/sized/20261223-rzbdr1sf-1200.jpg",
       "1600": "/uploads/sized/20261223-rzbdr1sf-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "fmsvbe71",
@@ -247,13 +255,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-vsk2e6yw.webp",
-     "caption": "",
+     "caption": "Ground floor",
      "variants": {
       "800": "/uploads/sized/20261223-vsk2e6yw-800.jpg",
       "1200": "/uploads/sized/20261223-vsk2e6yw-1200.jpg",
       "1600": "/uploads/sized/20261223-vsk2e6yw-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "8w7hoaee",
@@ -263,13 +272,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-j6gj1kn1.webp",
-     "caption": "",
+     "caption": "Lower basement",
      "variants": {
       "800": "/uploads/sized/20261223-j6gj1kn1-800.jpg",
       "1200": "/uploads/sized/20261223-j6gj1kn1-1200.jpg",
       "1600": "/uploads/sized/20261223-j6gj1kn1-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "reyw5zyn",
@@ -479,13 +489,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261009-iff7q4w7.png",
-     "caption": "",
+     "caption": "Airflow diagram",
      "variants": {
       "800": "/uploads/sized/20261009-iff7q4w7-800.jpg",
       "1200": "/uploads/sized/20261009-iff7q4w7-1200.jpg",
       "1600": "/uploads/sized/20261009-iff7q4w7-1600.jpg",
       "w": 2592
-     }
+     },
+     "label": true
     },
     {
      "id": "o8ieiw03",
@@ -495,13 +506,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261009-wstj8idl.webp",
-     "caption": "",
+     "caption": "Construction detail",
      "variants": {
       "800": "/uploads/sized/20261009-wstj8idl-800.jpg",
       "1200": "/uploads/sized/20261009-wstj8idl-1200.jpg",
       "1600": "/uploads/sized/20261009-wstj8idl-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     }
    ]
   },
@@ -540,14 +552,15 @@
      "y": 12,
      "w": 12,
      "h": 8,
-     "caption": "Image",
+     "caption": "Sections A and B",
      "src": "/uploads/20261024-6khpee2h.webp",
      "variants": {
       "800": "/uploads/sized/20261024-6khpee2h-800.jpg",
       "1200": "/uploads/sized/20261024-6khpee2h-1200.jpg",
       "1600": "/uploads/sized/20261024-6khpee2h-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "u60msflt",
@@ -557,13 +570,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-8tbeejah.webp",
-     "caption": "",
+     "caption": "Roof plan",
      "variants": {
       "800": "/uploads/sized/20261223-8tbeejah-800.jpg",
       "1200": "/uploads/sized/20261223-8tbeejah-1200.jpg",
       "1600": "/uploads/sized/20261223-8tbeejah-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "a8bb94go",
@@ -573,13 +587,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-azwmxhhh.webp",
-     "caption": "",
+     "caption": "Reflected ceiling plan",
      "variants": {
       "800": "/uploads/sized/20261223-azwmxhhh-800.jpg",
       "1200": "/uploads/sized/20261223-azwmxhhh-1200.jpg",
       "1600": "/uploads/sized/20261223-azwmxhhh-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "62yy84it",
@@ -589,13 +604,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-0s8zhdtv.webp",
-     "caption": "",
+     "caption": "Ground plan",
      "variants": {
       "800": "/uploads/sized/20261223-0s8zhdtv-800.jpg",
       "1200": "/uploads/sized/20261223-0s8zhdtv-1200.jpg",
       "1600": "/uploads/sized/20261223-0s8zhdtv-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "ys34kvi2",
@@ -605,13 +621,14 @@
      "w": 3,
      "h": 2,
      "src": "/uploads/20261024-s7259jov.webp",
-     "caption": "",
+     "caption": "Pressure diagram",
      "variants": {
       "800": "/uploads/sized/20261024-s7259jov-800.jpg",
       "1200": "/uploads/sized/20261024-s7259jov-1200.jpg",
       "1600": "/uploads/sized/20261024-s7259jov-1600.jpg",
       "w": 1916
-     }
+     },
+     "label": "under"
     },
     {
      "id": "4utreuun",
@@ -810,7 +827,7 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261111-1mmqe4qj.jpg",
-     "caption": "",
+     "caption": "Exploded axon",
      "variants": {
       "800": "/uploads/sized/20261111-1mmqe4qj-800.jpg",
       "1200": "/uploads/sized/20261111-1mmqe4qj-1200.jpg",
@@ -824,7 +841,8 @@
       "x": 50,
       "y": 50,
       "z": 0.82
-     }
+     },
+     "label": true
     },
     {
      "id": "g6i49b7a",
@@ -1155,7 +1173,7 @@
      "w": 6,
      "h": 3,
      "src": "/uploads/20261111-c87yhxga.jpg",
-     "caption": "",
+     "caption": "Axonometric studies",
      "variants": {
       "800": "/uploads/sized/20261111-c87yhxga-800.jpg",
       "1200": "/uploads/sized/20261111-c87yhxga-1200.jpg",
@@ -1167,7 +1185,8 @@
       "x": 50,
       "y": 50,
       "z": 0.95
-     }
+     },
+     "label": true
     }
    ]
   },
@@ -1207,13 +1226,14 @@
      "w": 12,
      "h": 4,
      "src": "/uploads/20261222-4urgebac.webp",
-     "caption": "",
+     "caption": "Elevation",
      "variants": {
       "800": "/uploads/sized/20261222-4urgebac-800.jpg",
       "1200": "/uploads/sized/20261222-4urgebac-1200.jpg",
       "1600": "/uploads/sized/20261222-4urgebac-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "uuidhlw5",
@@ -1223,13 +1243,14 @@
      "w": 6,
      "h": 8,
      "src": "/uploads/20261223-zggi21jn.webp",
-     "caption": "",
+     "caption": "Site axon",
      "variants": {
       "800": "/uploads/sized/20261223-zggi21jn-800.jpg",
       "1200": "/uploads/sized/20261223-zggi21jn-1200.jpg",
       "1600": "/uploads/sized/20261223-zggi21jn-1600.jpg",
       "w": 2416
-     }
+     },
+     "label": true
     },
     {
      "id": "vr43xpr6",
@@ -1239,13 +1260,14 @@
      "w": 6,
      "h": 8,
      "src": "/uploads/20261223-is84p2ki.webp",
-     "caption": "",
+     "caption": "Floor 6",
      "variants": {
       "800": "/uploads/sized/20261223-is84p2ki-800.jpg",
       "1200": "/uploads/sized/20261223-is84p2ki-1200.jpg",
       "1600": "/uploads/sized/20261223-is84p2ki-1600.jpg",
       "w": 2416
-     }
+     },
+     "label": true
     },
     {
      "id": "ckad66tl",
@@ -1255,13 +1277,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-liv1zcw0.webp",
-     "caption": "",
+     "caption": "Site plan",
      "variants": {
       "800": "/uploads/sized/20261223-liv1zcw0-800.jpg",
       "1200": "/uploads/sized/20261223-liv1zcw0-1200.jpg",
       "1600": "/uploads/sized/20261223-liv1zcw0-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "5a23zjey",
@@ -1271,13 +1294,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-o2qh147x.webp",
-     "caption": "",
+     "caption": "Ground plan",
      "variants": {
       "800": "/uploads/sized/20261223-o2qh147x-800.jpg",
       "1200": "/uploads/sized/20261223-o2qh147x-1200.jpg",
       "1600": "/uploads/sized/20261223-o2qh147x-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "s7p4esof",
@@ -1287,13 +1311,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-bxnnp88x.webp",
-     "caption": "",
+     "caption": "Unit types A to D",
      "variants": {
       "800": "/uploads/sized/20261222-bxnnp88x-800.jpg",
       "1200": "/uploads/sized/20261222-bxnnp88x-1200.jpg",
       "1600": "/uploads/sized/20261222-bxnnp88x-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "ynauirn6",
@@ -1303,13 +1328,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-vzaqvnpa.webp",
-     "caption": "",
+     "caption": "Floor 4",
      "variants": {
       "800": "/uploads/sized/20261223-vzaqvnpa-800.jpg",
       "1200": "/uploads/sized/20261223-vzaqvnpa-1200.jpg",
       "1600": "/uploads/sized/20261223-vzaqvnpa-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "irefue1d",
@@ -1319,13 +1345,14 @@
      "w": 12,
      "h": 5,
      "src": "/uploads/20261222-qe12u0pw.webp",
-     "caption": "",
+     "caption": "Section A",
      "variants": {
       "800": "/uploads/sized/20261222-qe12u0pw-800.jpg",
       "1200": "/uploads/sized/20261222-qe12u0pw-1200.jpg",
       "1600": "/uploads/sized/20261222-qe12u0pw-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "v6n8ix29",
@@ -1335,13 +1362,14 @@
      "w": 12,
      "h": 5,
      "src": "/uploads/20261222-ejn82plm.webp",
-     "caption": "",
+     "caption": "Section B",
      "variants": {
       "800": "/uploads/sized/20261222-ejn82plm-800.jpg",
       "1200": "/uploads/sized/20261222-ejn82plm-1200.jpg",
       "1600": "/uploads/sized/20261222-ejn82plm-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "6qo59csr",
@@ -1351,13 +1379,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261223-trpfz0a0.webp",
-     "caption": "",
+     "caption": "Project evolution",
      "variants": {
       "800": "/uploads/sized/20261223-trpfz0a0-800.jpg",
       "1200": "/uploads/sized/20261223-trpfz0a0-1200.jpg",
       "1600": "/uploads/sized/20261223-trpfz0a0-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": true
     },
     {
      "id": "2xacp80v",
@@ -1367,13 +1396,14 @@
      "w": 3,
      "h": 4,
      "src": "/uploads/20261223-06fyz41d.webp",
-     "caption": "",
+     "caption": "Circulation",
      "variants": {
       "800": "/uploads/sized/20261223-06fyz41d-800.jpg",
       "1200": "/uploads/sized/20261223-06fyz41d-1200.jpg",
       "1600": "/uploads/sized/20261223-06fyz41d-1600.jpg",
       "w": 1660
-     }
+     },
+     "label": true
     },
     {
      "id": "o9ufq48k",
@@ -1383,13 +1413,14 @@
      "w": 3,
      "h": 4,
      "src": "/uploads/20261223-nlgns80c.webp",
-     "caption": "",
+     "caption": "Program",
      "variants": {
       "800": "/uploads/sized/20261223-nlgns80c-800.jpg",
       "1200": "/uploads/sized/20261223-nlgns80c-1200.jpg",
       "1600": "/uploads/sized/20261223-nlgns80c-1600.jpg",
       "w": 1658
-     }
+     },
+     "label": true
     },
     {
      "id": "shkkq03z",
@@ -1704,13 +1735,14 @@
      "w": 6,
      "h": 8,
      "src": "/uploads/20261223-tw1x1udk.jpg",
-     "caption": "",
+     "caption": "Axon",
      "variants": {
       "800": "/uploads/sized/20261223-tw1x1udk-800.jpg",
       "1200": "/uploads/sized/20261223-tw1x1udk-1200.jpg",
       "1600": "/uploads/sized/20261223-tw1x1udk-1600.jpg",
       "w": 2400
-     }
+     },
+     "label": true
     },
     {
      "id": "5datejh9",
@@ -1720,13 +1752,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-yhud4udj.webp",
-     "caption": "",
+     "caption": "Elevation",
      "variants": {
       "800": "/uploads/sized/20261222-yhud4udj-800.jpg",
       "1200": "/uploads/sized/20261222-yhud4udj-1200.jpg",
       "1600": "/uploads/sized/20261222-yhud4udj-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": "bottom"
     },
     {
      "id": "c2ip9te7",
@@ -1736,13 +1769,14 @@
      "w": 6,
      "h": 4,
      "src": "/uploads/20261222-85tallgv.webp",
-     "caption": "",
+     "caption": "Section",
      "variants": {
       "800": "/uploads/sized/20261222-85tallgv-800.jpg",
       "1200": "/uploads/sized/20261222-85tallgv-1200.jpg",
       "1600": "/uploads/sized/20261222-85tallgv-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": "bottom"
     },
     {
      "id": "az8j62ba",
@@ -1752,13 +1786,14 @@
      "w": 5,
      "h": 8,
      "src": "/uploads/20261222-1251uiaz.webp",
-     "caption": "",
+     "caption": "Wall section",
      "variants": {
       "800": "/uploads/sized/20261222-1251uiaz-800.jpg",
       "1200": "/uploads/sized/20261222-1251uiaz-1200.jpg",
       "1600": "/uploads/sized/20261222-1251uiaz-1600.jpg",
       "w": 2000
-     }
+     },
+     "label": true
     },
     {
      "id": "okgxz0a1",
@@ -1768,13 +1803,14 @@
      "w": 4,
      "h": 3,
      "src": "/uploads/20261222-6vmykacb.webp",
-     "caption": "",
+     "caption": "Corona screen assembly",
      "variants": {
       "800": "/uploads/sized/20261222-6vmykacb-800.jpg",
       "1200": "/uploads/sized/20261222-6vmykacb-1200.jpg",
       "1600": "/uploads/sized/20261222-6vmykacb-1600.jpg",
       "w": 2800
-     }
+     },
+     "label": "under"
     },
     {
      "id": "jxvup64p",
@@ -1803,13 +1839,14 @@
      "y": 22,
      "w": 3,
      "h": 3,
-     "caption": "",
+     "caption": "Glazing assembly",
      "src": "/uploads/20261223-ikx2aq21.jpg",
      "variants": {
       "800": "/uploads/sized/20261223-ikx2aq21-800.jpg",
       "1200": "/uploads/sized/20261223-ikx2aq21-1200.jpg",
       "w": 1476
-     }
+     },
+     "label": "under"
     },
     {
      "id": "g64y39mz",

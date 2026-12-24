@@ -695,7 +695,7 @@ function itemEl(it, i) {
       inner.appendChild(f);
     } else if (src) {
       const m = isVideo(src) ? loopVideo(document.createElement('video')) : document.createElement('img');
-      if (m.tagName === 'IMG') { m.loading = 'lazy'; m.decoding = 'async'; m.alt = it.caption || ''; }
+      if (m.tagName === 'IMG') { m.loading = 'lazy'; m.decoding = 'async'; m.alt = [it.caption, it.sub].filter(Boolean).join(', '); }
       m.draggable = false;
       if (it.fit === 'contain') m.classList.add('contain');
       applyCrop(m, it.crop);
@@ -743,7 +743,14 @@ function itemEl(it, i) {
       const c = document.createElement('span');
       c.className = 'cap';
       c.textContent = it.caption;
-      inner.appendChild(c);
+      if (it.label) c.classList.add('label', { bottom: 'low', under: 'under' }[it.label] || 'high');   // a drawing's name: always visible, in the emptier left corner or underneath
+      (it.label === 'under' ? el : inner).appendChild(c);
+      if (it.sub && it.blur) {                      // one line under a Work tile's title, e.g. "K–5 elementary school"
+        const s = document.createElement('span');
+        s.className = 'cap cap-sub';
+        s.textContent = it.sub;
+        inner.appendChild(s);
+      }
     }
   }
   el.appendChild(inner);
@@ -1107,7 +1114,9 @@ function fillText(t, it) {
 
 // Blurred tiles: dark title on light photos, white title on dark ones
 function captionTone(inner, img) {
-  const cap = inner.querySelector('.cap');
+  for (const cap of $$('.cap', inner).reverse()) capTone(inner, img, cap);   // the title last: it sets the tile's tone
+}
+function capTone(inner, img, cap) {
   if (!cap || !img.naturalWidth || !inner.clientWidth) return;
   try {
     // draw the photo the way it sits in the tile (crop, fit and zoom), small: the tile is blurred anyway

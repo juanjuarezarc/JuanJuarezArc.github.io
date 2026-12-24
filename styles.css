@@ -329,6 +329,17 @@ a.inner.blurred:hover img, a.inner.blurred:hover video { filter: blur(calc(var(-
 .inner.blurred .cap .ltr { color: #fff; text-shadow: 0 0 18px rgba(0, 0, 0, .3); transition: color .4s var(--ease); }
 .inner.blurred .cap .ltr.dark { color: #000; text-shadow: 0 0 18px rgba(255, 255, 255, .35); }
 
+/* one line under the title, saying what the project is */
+.inner.blurred .cap.cap-sub {
+  top: calc(50% + clamp(11px, calc(var(--cell) * .15), 15px)); bottom: auto; padding: 0 8%; text-align: center;
+  font-size: clamp(11px, calc(var(--cell) * .125), 13px); letter-spacing: .02em; line-height: 1.3; text-transform: none;
+}
+/* names of drawings: always visible, in whichever left corner is empty */
+.cap.label { left: 10px; opacity: 1; transform: none; }
+.cap.label.high { top: 8px; bottom: auto; }
+.cap.label.low { bottom: 8px; }
+.cap.label.under { top: calc(100% + 6px); bottom: auto; white-space: nowrap; color: var(--fg); mix-blend-mode: normal; }
+
 /* credits pinned to the bottom of their text block (level with the image beside it) */
 .txt.split { display: flex; flex-direction: column; min-height: 100%; }
 .txt.split .txt-foot { margin-top: auto; padding-top: 1.6em; }
@@ -500,6 +511,11 @@ body:not(.editing) .dock .edit-only { display: none; }
   .txt.size-l { font-size: max(13px, calc(var(--cell) * .3)); }
   .txt.size-xl { font-size: max(18px, calc(var(--cell) * .6)); }
   .cap { left: 8px; bottom: 6px; font-size: 10px; }
+  .cap.label { left: 4px; font-size: 9px; }
+  .cap.label.high { top: 3px; }
+  .cap.label.low { bottom: 3px; }
+  .cap.label.under { top: calc(100% + 2px); }
+  .inner.blurred .cap.cap-sub { top: calc(50% + 9px); font-size: 9px; padding: 0 5%; }
   body.editing .item { touch-action: none; }   /* drag blocks with a finger in owner mode */
   /* finer, smaller dust on phones (the textures are drawn at double resolution, so they stay crisp) */
   .inner.blurred .specks.fine { background-size: 233px 233px; }
