@@ -176,7 +176,7 @@ async function boot() {
 
   if (location.hash) {
     const t = document.getElementById(location.hash.slice(1));
-    if (t) { t.scrollIntoView(); requestAnimationFrame(() => t.scrollIntoView()); }
+    if (t) { t.scrollIntoView(); pagesScroll(); requestAnimationFrame(() => { t.scrollIntoView(); pagesScroll(); }); }
   }
   if (owner) { showDock(); }
   if (route.admin) {
@@ -208,6 +208,7 @@ function render() {
   renderSocials();
   $$('#view .board').forEach(b => renderBoard(b));
   observeReveals();
+  measurePages();
   if (editing) setEditing(true);
 }
 
@@ -216,10 +217,10 @@ function resumeHTML() {
   const rows = C.home.resume || [];
   if (!rows.length) return '';
   const f = (key, cls) => `<span class="${cls}" data-edit="home.resume.${key}"></span>`;
-  return `<section class="zone page" id="resume">
-    <h2 class="reveal" data-edit="home.resumeTitle"></h2>
+  return `<section class="zone page" id="resume"><div class="page-stick"><div class="page-inner">
+    <h2 class="fx" data-edit="home.resumeTitle"></h2>
     <div class="cv">${rows.map((r, i) => `
-      <div class="cv-row reveal">
+      <div class="cv-row fx">
         <h3 data-edit="home.resume.${i}.label"></h3>
         <div>${r.items.map((it, j) => `
           <div class="cv-item">
@@ -229,8 +230,8 @@ function resumeHTML() {
         </div>
       </div>`).join('')}
     </div>
-    ${safeSrc(C.site.resume) ? `<a class="cv-pdf" href="${safeSrc(C.site.resume)}" target="_blank" rel="noopener">Open PDF</a>` : ''}
-  </section>`;
+    ${safeSrc(C.site.resume) ? `<a class="cv-pdf fx" href="${safeSrc(C.site.resume)}" target="_blank" rel="noopener">Open PDF</a>` : ''}
+  </div></div></section>`;
 }
 
 function homeHTML() {
@@ -245,28 +246,28 @@ function homeHTML() {
   </section>
 
   <section class="zone" id="work">
-    <header class="zone-head reveal">
+    <header class="zone-head" id="workHead">
       <h2 data-edit="home.workTitle"></h2>
       <p data-edit="home.workSub"></p>
     </header>
     <div class="board dim" data-board="work"></div>
   </section>
 
-  <section class="zone narrow page" id="about">
-    <h2 class="reveal" data-edit="home.aboutTitle"></h2>
-    <div class="prose reveal" data-edit="home.aboutText" data-rich></div>
-    <div class="board side" data-board="about"></div>
-  </section>
+  <section class="zone narrow page" id="about"><div class="page-stick"><div class="page-inner">
+    <h2 class="fx" data-edit="home.aboutTitle"></h2>
+    <div class="prose fx" data-edit="home.aboutText" data-rich></div>
+    <div class="board side fx" data-board="about"></div>
+  </div></div></section>
 
   ${resumeHTML()}
 
-  <section class="zone narrow page" id="contact">
-    <h2 class="reveal" data-edit="home.contactTitle"></h2>
-    <div class="prose reveal" data-edit="home.contactText" data-rich></div>
-    <a class="mail reveal" data-edit="site.email" data-mail></a>
-    <div class="socials reveal" id="socials"></div>
-    <div class="board side" data-board="contact"></div>
-  </section>`;
+  <section class="zone narrow page" id="contact"><div class="page-stick"><div class="page-inner">
+    <h2 class="fx" data-edit="home.contactTitle"></h2>
+    <div class="prose fx" data-edit="home.contactText" data-rich></div>
+    <a class="mail fx" data-edit="site.email" data-mail></a>
+    <div class="socials fx" id="socials"></div>
+    <div class="board side fx" data-board="contact"></div>
+  </div></div></section>`;
 }
 
 function projectHTML(slug) {
@@ -630,6 +631,63 @@ const io = new IntersectionObserver(entries => {
 }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
 function observeReveals(root = document) { $$('.reveal:not(.in)', root).forEach(el => io.observe(el)); }
 
+/* ---------- home page: sections pinned to the screen (like apple.com/apple-vision-pro) ----------
+   About, Resume and Contact each hold still for a moment, then fade and shrink away while the next one
+   rises in on top. Everything follows the scroll position, so it plays backwards going up.
+   Sections taller than the screen (the resume on phones) scroll to their end before they hold. */
+const PIN = 1.5;                                            // screens of scrolling from one section to the next
+const ease01 = t => { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
+const pagesOn = () => !editing && !reduceMotion && !!$('.zone.page');
+let pageVH = 0;                                             // the CSS "svh" screen: steady while a phone's address bar comes and goes
+function measurePages() {
+  const on = pagesOn(), zones = $$('.zone.page');
+  if (zones.length) pageVH = parseFloat(getComputedStyle($('.page-stick', zones[0])).minHeight) || innerHeight;
+  document.body.classList.toggle('pinned', on);
+  zones.forEach((z, i) => {
+    const stick = $('.page-stick', z);
+    if (!on) { z.style.height = stick.style.top = ''; return; }
+    const h = stick.offsetHeight, vh = pageVH;               // set in place, never cleared first: that would make the page jump
+    stick.style.top = `${Math.min(0, vh - h)}px`;
+    z.style.height = `${h + (i < zones.length - 1 ? PIN * vh : 0)}px`;
+  });
+  pagesScroll();
+}
+function pagesScroll() {
+  const zones = $$('.zone.page');
+  if (!zones.length) return;
+  const on = pagesOn(), vh = pageVH || innerHeight, head = $('#workHead'), work = $('.board[data-board="work"]');
+  if (head) {
+    const b = head.getBoundingClientRect();
+    const q = on ? ease01((vh * .95 - b.top) / (vh * .3)) * ease01((b.bottom - vh * .08) / (vh * .22)) : 1;
+    head.style.opacity = on ? q : '';
+    head.style.transform = on && b.top > vh * .5 ? `translateY(${(1 - q) * 48}px)` : '';
+  }
+  if (work) work.style.opacity = on ? ease01((work.getBoundingClientRect().bottom - vh * .1) / (vh * .35)) : '';
+  zones.forEach((z, i) => {
+    const inner = $('.page-inner', z), fx = $$('.fx', z);
+    if (!on) {
+      inner.style.cssText = '';
+      fx.forEach(e => { e.style.opacity = e.style.transform = ''; });
+      return;
+    }
+    const b = z.getBoundingClientRect();
+    const from = i ? .42 : .62;                             // the first one arrives on an empty screen, so it starts sooner
+    const q = clamp((from * vh - b.top) / (from * vh), 0, 1);
+    const out = i < zones.length - 1 ? ease01((.85 * vh - (b.bottom - vh)) / (.45 * vh)) : 0;
+    const step = .5 / Math.max(1, fx.length - 1);           // heading first, then line by line
+    fx.forEach((e, n) => {
+      const t = ease01((q - (fx.length > 1 ? n * step : 0)) / .5);
+      e.style.opacity = t;
+      e.style.transform = t < 1 ? `translateY(${(1 - t) * 40}px)` : '';
+    });
+    inner.style.opacity = 1 - out;
+    inner.style.transform = out ? `scale(${1 - out * .1}) translateY(${-out * 40}px)` : '';
+    inner.style.pointerEvents = q > .5 && out < .5 ? 'auto' : 'none';
+  });
+}
+addEventListener('resize', measurePages);
+if (document.fonts) document.fonts.ready.then(() => { if ($('.zone.page')) measurePages(); });
+
 /* ---------- hero scale-out + frosted nav ---------- */
 let ticking = false;
 function onScroll() {
@@ -639,6 +697,7 @@ function onScroll() {
     ticking = false;
     $('#nav').classList.toggle('scrolled', scrollY > 8);
     projectHeroScroll();
+    pagesScroll();
     const hero = $('.hero'), inner = $('.hero-inner');
     if (!hero || !inner || reduceMotion) return;
     const r = hero.getBoundingClientRect();
@@ -1956,6 +2015,7 @@ function setEditing(on) {
   }
   $$('#view .board').forEach(layoutBoard);
   renderSocials();
+  measurePages();
   updateDock();
 }
 
