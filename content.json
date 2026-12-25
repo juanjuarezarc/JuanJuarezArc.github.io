@@ -38,7 +38,7 @@
      {
       "title": "Southern California Institute of Architecture (SCI-Arc)",
       "date": "Expected 2029",
-      "text": "Bachelor of Architecture"
+      "text": "Bachelor of Architecture<br>Studio work: 50-unit housing, athletic facility, K–5 school"
      },
      {
       "title": "Citrus College",
@@ -52,7 +52,7 @@
      {
       "title": "Teaching Assistant, Design Immersion Days (DID)",
       "date": "June–July 2026",
-      "text": "SCI-Arc<br>Helped around 60 high school students photograph their work, arrange their portfolios and develop their designs"
+      "text": "SCI-Arc<br>Guided approximately 60 high school students in project photography, portfolio composition and design development"
      },
      {
       "title": "Library Assistant, work-study",
@@ -183,7 +183,7 @@
      "blur": true,
      "link": "p:cluster",
      "fit": "cover",
-     "sub": "48-unit housing, Los Angeles"
+     "sub": "50-unit housing, Los Angeles"
     },
     {
      "id": "w5",
@@ -1259,7 +1259,7 @@
      "w": 4,
      "h": 10,
      "size": "m",
-     "html": "<p>A 48-unit housing project in Los Angeles, generated from one split stair. A 90-degree bend and faceted landings turn the stair into a place to stop and meet. Copied and mirrored, two stairs interlock, giving each floor two landings.</p><p>Four units gather around each landing to build up the mass, then the stair carves back into them. The back stays solid, with balconies cut in as slots. The front opens up like a cave. As the stair steps sideways the units follow, and each step becomes a terrace for the unit above.</p><p>One building holds studios, the other one- and two-bedroom units. They connect only at the ground and sixth floors, with an open garden between them. Every edge facing the stairs is glass, so circulation also brings light into the homes.</p><p>The facade looks irregular but follows a rule: each row of windows shifts half a module. Fin-like mullions project out, stress the height and hide the floor seams.</p><p><br></p><p>Individual Project</p><p>3A Design Studio</p><p>Institution: SCI Arc</p><p>Instructor: Ramiro Diaz-Granados</p>"
+     "html": "<p>A 50-unit housing project in Los Angeles, generated from one split stair. A 90-degree bend and faceted landings turn the stair into a place to stop and meet. Copied and mirrored, two stairs interlock, giving each floor two landings.</p><p>Four units gather around each landing to build up the mass, then the stair carves back into them. The back stays solid, with balconies cut in as slots. The front opens up like a cave. As the stair steps sideways the units follow, and each step becomes a terrace for the unit above.</p><p>One building holds studios, the other one- and two-bedroom units. They connect only at the ground and sixth floors, with an open garden between them. Every edge facing the stairs is glass, so circulation also brings light into the homes.</p><p>The facade looks irregular but follows a rule: each row of windows shifts half a module. Fin-like mullions project out, stress the height and hide the floor seams.</p><p><br></p><p>Individual Project</p><p>3A Design Studio</p><p>Institution: SCI Arc</p><p>Instructor: Ramiro Diaz-Granados</p>"
     },
     {
      "id": "fc1golhk",
